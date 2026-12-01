@@ -1,3 +1,29 @@
+── 🥇 नयाँ (2026-12, build PRK-PERF · 2026-07-10z38): सफ्टवेयर तथा IT सबैतिर पहिलो ──
+📐 होमपेजको क्रम: Hero → "सफ्टवेयर तथा IT समाधान" → Four Guarantees →
+   500+/13+ stats पट्टी → Project Showcase → हाम्रा सेवाहरू → … (अरू सबैको
+   क्रम पहिलेकै)। IT सेक्सनसँगै लुकेको <section class="prk-parity"> पनि
+   सरेको छ — दुवै सँगै भए पछिल्ला सबै section को रङ पहिलेकै रहन्छ
+   (तीनै theme मा जाँचिएको)। सार्नु/हटाउनु परे दुवै सँगै।
+🥇 IT पहिलो: माथिको menu र mobile menu (होम → IT समाधान → सेवाहरू …),
+   logo थिच्दा खुल्ने "सेवाहरू" menu, footer "हाम्रा सेवाहरू", contact
+   form, quote form र admin CRM को सेवा छनोट, "ℹ️ थप" panel (पहिलो लाइन +
+   "हेर्नुहोस्" link)। "हाम्रा सेवाहरू" को १० वटा card मा IT card थपिएको छैन।
+❓ FAQ: पहिलो प्रश्न "💻 तपाईंहरू सफ्टवेयर तथा IT सेवा पनि दिनुहुन्छ?"
+   (page, FAQ schema/JSON-LD, FAQ data) + "💻 Software & IT" quick-ask बटन
+   (quote form मा IT सन्देश सहित खुल्छ)।
+🤖 Chatbot: "के के सेवा दिनुहुन्छ? / What services do you offer? / sewa
+   k k chha?" जस्ता प्रश्नमा सेवा सूची आउँछ र पहिलो लाइन "💻 सफ्टवेयर
+   तथा IT समाधान …" (पहिले यस्ता प्रश्नमा warranty को जवाफ वा "जानकारी
+   छैन" आउँथ्यो)। Admin ले save गरेको FAQ सूचीमा पनि IT प्रश्न पहिलो
+   जोडिन्छ (save नगरी, chatbot भित्र मात्र)। AI context र
+   prerak-ai-worker.js मा पनि IT पहिलो।
+   ⚠️ prerak-ai-worker.js फेरि Cloudflare मा paste + Deploy गर्नुहोस्।
+🔢 Build PRK-PERF · 2026-07-10z38 · sw.js cache prerak-cache-v10।
+🛡️ नछोइएका: hero शीर्षक, static stats 500+/13+, Firebase Auth, Super
+   Admin gate, apWaBridge, apOtpDebugGuard, hero stats sync, html
+   lang="ne", र z36/z37 का सबै काम (Ganak बटन, ticker, footer, badge)।
+
+
 ── ✨ नयाँ (2026-12, build PRK-PERF · 2026-07-10z37): सफ्टवेयर/IT को झलक ──
 🦶 Footer (बायाँ): "Complete Construction, Interior & Software/IT
    Solutions — Hetauda, Nepal" / "सम्पूर्ण निर्माण, इन्टेरियर तथा
