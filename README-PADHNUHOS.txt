@@ -1,3 +1,56 @@
+── 💻 नयाँ (2026-12, build PRK-PERF · 2026-07-10z36): "सफ्टवेयर तथा IT समाधान" ──
+📍 कहाँ: होमपेजमा "हाम्रा सेवाहरू" सेक्सनको ठीक पछि नयाँ ठूलो सेक्सन
+   (id="it-solutions")। Eyebrow "IT & Smart Solutions / IT तथा स्मार्ट
+   समाधान", शीर्षक "Digital & IT Solutions / सफ्टवेयर तथा IT समाधान"।
+   सीधा link: prerakmultipurpose.com/#it-solutions
+   (अंग्रेजीमा खोल्न: prerakmultipurpose.com/?lang=en#it-solutions)
+🅰️ भाग क — "हाम्रा Software/App": यान (Yaan) ठूलो card (५ वटा
+   interlinked app, ट्रिप बुकिङ · टिकट · भुक्तानी · GPS · पुश नोटिफिकेसन,
+   "खोल्नुहोस्" बटनले yaan-customer.vercel.app नयाँ tab मा खोल्छ) +
+   Ganak, ShuddhaType, PRERAK CRM, EstimatePro, Doctor Saap साना card
+   (सबै बराबर; Live / In development जस्ता चिनो छैनन्)।
+🅱️ भाग ख — "IT सेवा दायरा" (प्रबन्धपत्र दफा ५(१)): स्मार्ट बोर्ड/IT
+   उपकरण · डिजिटल क्लासरुम/अफिस अटोमेसन · सीसीटीभी/नेटवर्किङ/बायोमेट्रिक ·
+   सफ्टवेयर/एप/वेब/AI परामर्श · पावर ब्याकअप तथा सोलार (UPS, इन्भर्टर,
+   सोलार प्रणाली)। तल WhatsApp/फोन बटन। फर्निचर, सब-कन्ट्र्याक्ट र
+   बोलपत्र राखिएको छैन। पुरानो कम्पनी नाम कतै राखिएको छैन।
+🔗 Link: माथिको menu (1300px भन्दा चौडा screen मा "Digital & IT /
+   IT समाधान"), logo थिच्दा खुल्ने "सेवाहरू" menu (💻 सफ्टवेयर र IT),
+   mobile menu, footer "हाम्रा सेवाहरू" सूची, र contact form को सेवा
+   छनोटमा "Software & IT Solutions"।
+☀️ सोलार: "हामी सोलार प्यानल, ब्याट्री वा इन्भर्टर दिँदैनौं" वाक्य
+   सबैतिरबाट हटाइयो → "हामी UPS, इन्भर्टर र सोलार प्रणालीको आपूर्ति
+   तथा जडान पनि गर्छौं।" (FAQ, FAQ schema/JSON-LD, पुराना saved/Firestore
+   FAQ स्वतः, meta/og/twitter description, JSON-LD सेवा सूची, chatbot)।
+🤖 Chatbot: FAQ-mode मा CCTV, software, app, smart board, inverter,
+   UPS, Yaan… सोध्दा IT जवाफ + "IT समाधान हेर्नुहोस्" link। AI-mode को
+   context र prerak-ai-worker.js (SYSTEM_PROMPT को अन्तिम वाक्य +
+   BUSINESS_FACTS) मा पनि नयाँ जानकारी।
+   ⚠️ अनिवार्य: नयाँ prerak-ai-worker.js लाई Cloudflare → Workers →
+   prerak-ai → Edit code मा पूरै paste गरी Deploy गर्नुहोस् (नगरेसम्म AI
+   जवाफमा पुरानै "inverter दिँदैनौं" नियम चल्छ)।
+🌐 ?lang=en / ?lang=ne: पहिले साइटमा थिएन — अब address मा राखे सोही
+   भाषामा खुल्छ (cloud settings आएपछि पनि); EN/NE बटन थिचेपछि visitor
+   को रोजाइ चल्छ।
+🧭 Menu/footer link: lazy-render (content-visibility) का कारण पहिले
+   पहिलो click मा section भन्दा माथि/तल रोकिन्थ्यो — अब scroll रोकिएपछि
+   ठीक section मा पुग्छ (सबै # link मा लागू; prkAnchorSettle)।
+🎨 Theme: corporate/dark/saffron तीनैमा र mobile मा जाँचियो। पछिल्ला
+   section को रङ (nth-child) नबिग्रियोस् भनेर नयाँ सेक्सनपछि खाली लुकेको
+   <section class="prk-parity"> राखिएको छ — नहटाउनुहोस्।
+🔢 Build: PRK-PERF · 2026-07-10z36 · sw.js cache prerak-cache-v8
+   (पुराना visitor ले पनि नयाँ page पाउँछन्) · manifest description मा
+   "Solar · IT Solutions"।
+🛡️ नछोइएका (जस्ताको तस्तै): Firebase Auth login, Super Admin gate
+   (salted SHA-256), apOtpDebugGuard, apWaBridge (WhatsApp form → CRM
+   lead, २ मिनेट dedupe), hero stats sync, static stats 500+/13+,
+   html lang="ne", Cloud Save Verify fix, Hero/Ticker/Notice Board
+   layout, _imgFB placeholder र IndexedDB hydration, festive, admin
+   panel, sahayak फाइलहरू। "१० सेवा" को services grid पनि उस्तै।
+✏️ Content बदल्न: index.html मा id="it-solutions" खोज्नुहोस् — हरेक
+   card मा <span class="en"> (English) र <span class="ne np"> (नेपाली)।
+
+
 ── 🛠️ नयाँ (2026-10): DEVELOPER / ADMIN पट्टी — live site मा नदेखिने ──
 ✅ "PRERAK build PRK-PERF …" सूचना र footer को build नम्बर अब live site
    (prerakmultipurpose.com) मा कहिल्यै देखिँदैन — admin लाई पनि होइन।
@@ -118,8 +171,8 @@
 📜 स्थायी System Prompt: prerak-ai-worker.js को SYSTEM_PROMPT —
    Gemini को systemInstruction मा पठाइन्छ। बदल्नुपरे त्यही text
    मात्र फेर्नुहोस् र Cloudflare मा फेरि paste + Deploy गर्नुहोस्।
-☀️ Solar सेवा = सोलार वाटर हिटर र गिजर जडान मात्र (सोलार panel,
-   battery वा inverter होइन) — site, FAQ, team card सबैतिर।
+☀️ Solar (2026-12 देखि): UPS, इन्भर्टर, सोलार प्रणाली, सोलार वाटर
+   हिटर र गिजरको आपूर्ति तथा जडान — माथिको "सफ्टवेयर तथा IT समाधान" हेर्नुहोस्।
 ⚠️ अनिवार्य: नयाँ prerak-ai-worker.js लाई Cloudflare → Workers →
    prerak-ai → Edit code मा पूरै paste गरी Deploy गर्नुहोस्।
    (paste नगरेसम्म AI जवाफमा पुरानै नियम चल्छ; website को
