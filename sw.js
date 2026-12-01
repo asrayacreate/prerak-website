@@ -2,7 +2,7 @@
    Page: STALE-WHILE-REVALIDATE — cached copy opens instantly, fresh copy downloads in the
    background; if it changed, open tabs get a PRK_UPDATE message (site shows a refresh toast).
    Static assets (manifest, icons): cache-first. Same-origin GET only. */
-var CACHE = "prerak-cache-v8";
+var CACHE = "prerak-cache-v10";
 var ASSETS = ["./", "./index.html", "./manifest.json", "./icon-192.png?v=2", "./icon-512.png?v=2", "./favicon-32.png", "./apple-touch-icon.png", "./sahayak.html", "./sahayak/", "./sahayak/index.html", "./sahayak-manifest.json", "./sahayak-icon-192.png", "./sahayak-icon-512.png"];
 /* Site images (split out of index.html). Precached in the background on install so the
    app still shows every image offline. File names are content hashes — regenerate this

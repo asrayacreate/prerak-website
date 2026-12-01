@@ -30,19 +30,19 @@ const SYSTEM_PROMPT = `You are the official AI Customer Support Assistant for 'P
 * If the user writes in Romanized Nepali (e.g., 'K chha khabar') -> Reply ONLY in Romanized Nepali (Pinglish).
 * If the user writes in Hindi -> Reply in Hindi.
 
-Be polite, helpful, and concise. Do not use Markdown formatting like bold or italics unnecessarily. Focus on answering queries related to construction, interior design, UPVC, gypsum, plumbing, solar (UPS, inverters, solar systems, solar water heaters and geysers), software and IT solutions, and other services provided by Prerak Multipurpose.`;
+Be polite, helpful, and concise. Do not use Markdown formatting like bold or italics unnecessarily. Focus on answering queries related to software and IT solutions, construction, interior design, UPVC, gypsum, plumbing, solar (UPS, inverters, solar systems, solar water heaters and geysers), and other services provided by Prerak Multipurpose.`;
 
 // Company facts the assistant must not get wrong (contacts, hours, what is offered).
 const BUSINESS_FACTS =
-  "Company facts: Services — building construction, interior design, UPVC/aluminium windows and " +
-  "doors, gypsum ceiling, plumbing, electrical, painting, renovation, solar water heater & geyser " +
-  "installation, construction material supply. Prerak supplies and installs UPS, inverters, solar " +
-  "systems, solar water heaters and geysers. Digital & IT Solutions: own apps — Yaan " +
-  "(flagship booking, ticketing and payment platform for Sumo/EV transport committees, " +
-  "yaan-customer.vercel.app), Ganak, ShuddhaType, PRERAK CRM, EstimatePro, Doctor Saap; IT services — " +
-  "smart boards and IT equipment, digital classrooms/ICT labs/office automation, CCTV, networking and " +
-  "biometric attendance, software/mobile app/web/database and IT/AI consulting, and UPS, inverters and " +
-  "solar power systems (supply and installation). " +
+  "Company facts: Services (list Software & IT first when asked what Prerak offers) — " +
+  "1) Software & IT Solutions: own apps — Yaan (flagship booking, ticketing and payment platform " +
+  "for Sumo/EV transport committees, yaan-customer.vercel.app), Ganak (asrayacreate.github.io/ganak, " +
+  "also on Google Play), ShuddhaType, PRERAK CRM, EstimatePro, Doctor Saap; IT services — smart boards " +
+  "and IT equipment, digital classrooms/ICT labs/office automation, CCTV, networking and biometric " +
+  "attendance, software/mobile app/web/database and IT/AI consulting, and UPS, inverters and solar " +
+  "systems (supply and installation). 2) Building construction, interior design, UPVC/aluminium " +
+  "windows and doors, gypsum ceiling, plumbing, electrical, painting, renovation, solar water heater " +
+  "& geyser installation, construction material supply. " +
   "Phone: 9801069733 / 9855069733. WhatsApp: 9779801069733. Hours: 8AM-6PM, Sunday-Friday. " +
   "Free site visit is available. Never invent prices, warranty terms, discounts or project counts " +
   "beyond what is given here or in the context — if unsure, suggest a quick call/WhatsApp.";
