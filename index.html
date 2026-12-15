@@ -108,7 +108,7 @@ html.prk-dev #prkBuildBadge{display:inline-flex!important}
 </style>
 <script id="apBuildBannerGateJs">
 /* change the build label here only */
-window.PRK_BUILD="PRK-PERF · 2026-07-10z39";
+window.PRK_BUILD="PRK-PERF · 2026-12-15z40";
 window.PRK_DEV=(function(){try{var h=location.hostname;return location.protocol==="file:"||h==="localhost"||h==="127.0.0.1"||h==="::1"||h==="[::1]"||/\.local$/.test(h)}catch(e){return false}})();
 if(window.PRK_DEV){
   document.documentElement.classList.add("prk-dev","prk-local");
@@ -6416,6 +6416,52 @@ window.prkFestiveTicker=function(){
   }catch(e){}
   try{(typeof D!=="undefined"&&D&&Array.isArray(D.ticker)?D.ticker:[]).filter(live).forEach(function(n){add(n.ico,n.msg,n.ne||n.msg)})}catch(e){}
   return out};
+</script>
+<style id="prkPolish1215">
+/* ═══ 2026-12-15 polish ═══
+   1) Phone header: on screens narrower than ~430px the four header buttons ran past the right edge,
+      so the ☰ menu button was off-screen (360/390px phones) or cut off. On phones the small header
+      WhatsApp icon now hides (the big WhatsApp button in the bottom bar and the floating one stay),
+      and the remaining buttons are 36px with tighter gaps. Only on very small phones (≤350px) the
+      flag beside the logo also hides, to make room.
+   2) ☰ bars were cream on the white corporate header (almost invisible) → navy in that theme.
+   3) Pricing: the struck-through "old" price next to each plan read as a discount that isn't offered.
+      Hidden for visitors (admin still sees and can edit it). Delete this rule to show it again.
+   4) Readability: in the default (corporate) theme every section is light, and the gold accent word in
+      section headings, the small gold label above them and "Multipurpose Pvt. Ltd." under the logo measured 1.8–2.7:1 contrast (hard to read in
+      sunlight). Same gold family, darker shade (#8a6114, already used for prices in this theme).
+      The BEFORE / AFTER tags on the photo slider had dark grey text on a dark chip → white. */
+@media (max-width:430px){
+  .nav-in{gap:6px!important}
+  .nav-in .nav-r{gap:6px!important}
+  .nav-in .nav-r>a.nav-wa{display:none!important}
+  .nav-in .nav-r>a,.nav-in .nav-r>button{width:36px!important;height:36px!important;min-width:36px!important;flex:0 0 36px!important}
+}
+@media (max-width:350px){
+  html body:not(.admin-mode) .nav-in .logo-flag{display:none!important}
+}
+html[data-t="corporate"] #menuTog .htog-bar{background:#1a3a6e!important}
+body:not(.admin-mode) .price-card-pub div[style*="line-through"]{display:none!important}
+html[data-t="corporate"] body section[id] .sh .stl em,html[data-t="corporate"] body section[id] .sh .sey,html[data-t="corporate"] body .nav-in .logo-sb{color:#8a6114!important;-webkit-text-fill-color:#8a6114!important}
+html body .ba-item .ba-tag{color:#fff!important;-webkit-text-fill-color:#fff!important}
+</style>
+<script id="prkLeadEvents">
+/* Lead events for Google Analytics (GA4): phone_click, whatsapp_click, email_click and
+   generate_lead (contact form saved). They are queued in dataLayer and only reach Google once a
+   real Measurement ID replaces G-XXXXXXXXXX above — until then nothing is sent anywhere. */
+(function(){
+  function ev(name,params){try{if(typeof window.gtag==="function")window.gtag("event",name,params||{})}catch(e){}}
+  function where(el){try{var s=el.closest("section[id],footer,header,nav,[id^=pcm],.mob-bar");return s?(s.id||s.tagName.toLowerCase()):""}catch(e){return ""}}
+  document.addEventListener("click",function(e){
+    var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;
+    var h=a.getAttribute("href")||"",n=/^tel:/i.test(h)?"phone_click":/wa\.me|whatsapp\.com/i.test(h)?"whatsapp_click":/^mailto:/i.test(h)?"email_click":"";
+    if(n)ev(n,{link_url:h.split("?")[0],placement:where(a)});
+  },true);
+  function watch(){var st=document.getElementById("cf-status");if(!st||!window.MutationObserver)return;
+    new MutationObserver(function(){if(st.querySelector(".cf-ok")&&!st._prkLead){st._prkLead=1;ev("generate_lead",{form:"contact"})}
+      if(!st.querySelector(".cf-ok"))st._prkLead=0}).observe(st,{childList:true,subtree:true})}
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",watch);else watch();
+})();
 </script>
 </body>
 </html>
