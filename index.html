@@ -108,7 +108,7 @@ html.prk-dev #prkBuildBadge{display:inline-flex!important}
 </style>
 <script id="apBuildBannerGateJs">
 /* change the build label here only */
-window.PRK_BUILD="PRK-PERF · 2026-12-15z40";
+window.PRK_BUILD="PRK-PERF · 2026-12-15z41";
 window.PRK_DEV=(function(){try{var h=location.hostname;return location.protocol==="file:"||h==="localhost"||h==="127.0.0.1"||h==="::1"||h==="[::1]"||/\.local$/.test(h)}catch(e){return false}})();
 if(window.PRK_DEV){
   document.documentElement.classList.add("prk-dev","prk-local");
@@ -1532,7 +1532,28 @@ html[data-t="dark"] body:not(.admin-mode) .h-acts .btn-g:hover::after,html[data-
      alternating background) exactly as before. Move or remove the two together. -->
 <section class="sec dit" id="it-solutions" aria-labelledby="dit-title-en">
   <div class="si">
+    <!-- ═══ TWO SERVICE GROUPS (2026-12-15) — tells visitors up front that we work in two separate areas.
+         Lives inside this section on purpose (not a new <section>), so section order/background parity stays. ═══ -->
+    <div class="p2-wrap reveal" id="what-we-do" aria-labelledby="p2-title-en">
+      <h2 class="p2-h en" id="p2-title-en">Two separate areas of work — pick the one you need</h2>
+      <h2 class="p2-h ne np">हाम्रा दुई छुट्टाछुट्टै सेवा क्षेत्र — तपाईंलाई चाहिएको छान्नुहोस्</h2>
+      <div class="p2-grid">
+        <a class="p2-card p2-build" href="#services">
+          <span class="p2-ico" aria-hidden="true">🏗️</span>
+          <span class="p2-t"><span class="en">Construction &amp; Interior</span><span class="ne np">निर्माण तथा इन्टेरियर</span></span>
+          <span class="p2-d"><span class="en">Houses and buildings from foundation to finishing — interior design, UPVC/aluminium, gypsum ceiling, plumbing, electrical, renovation, prefab and glass work, with site supervision &amp; BOQ.</span><span class="ne np">जगदेखि फिनिसिङसम्म घर तथा भवन निर्माण — इन्टेरियर डिजाइन, UPVC/एल्युमिनियम, जिप्सम सिलिङ, प्लम्बिङ, इलेक्ट्रिकल, पुनर्निर्माण, प्रिफ्याब र ग्लास काम, साइट सुपरभिजन र BOQ सहित।</span></span>
+          <span class="p2-go"><span class="en">See construction &amp; interior services →</span><span class="ne np">निर्माण तथा इन्टेरियर सेवा हेर्नुहोस् →</span></span>
+        </a>
+        <a class="p2-card p2-it" href="#it-group">
+          <span class="p2-ico" aria-hidden="true">💻</span>
+          <span class="p2-t"><span class="en">Software &amp; IT</span><span class="ne np">सफ्टवेयर तथा IT</span></span>
+          <span class="p2-d"><span class="en">Our own apps (Yaan, Ganak, ShuddhaType, PRERAK CRM, EstimatePro) and IT for schools, offices and businesses — smart boards, CCTV, networking, biometric, UPS/inverter/solar: supply, installation and support.</span><span class="ne np">हाम्रै एप (यान, Ganak, ShuddhaType, PRERAK CRM, EstimatePro) र विद्यालय, कार्यालय तथा व्यवसायका लागि IT — स्मार्ट बोर्ड, CCTV, नेटवर्किङ, बायोमेट्रिक, UPS/इन्भर्टर/सोलार: आपूर्ति, जडान र सहयोग।</span></span>
+          <span class="p2-go"><span class="en">See software &amp; IT services →</span><span class="ne np">सफ्टवेयर तथा IT सेवा हेर्नुहोस् →</span></span>
+        </a>
+      </div>
+    </div>
     <div class="sh reveal">
+      <div class="p2-tag p2-tag-it" id="it-group"><span aria-hidden="true">💻</span> <span class="en">Service group: Software &amp; IT</span><span class="ne np">सेवा समूह: सफ्टवेयर तथा IT</span></div>
       <div class="sey en">IT &amp; Smart Solutions</div><div class="sey ne np">IT तथा स्मार्ट समाधान</div>
       <h2 class="stl en" id="dit-title-en">Digital &amp; IT <em>Solutions</em></h2>
       <h2 class="stl ne np">सफ्टवेयर तथा <em>IT समाधान</em></h2>
@@ -1732,11 +1753,12 @@ html[data-t="dark"] body:not(.admin-mode) .h-acts .btn-g:hover::after,html[data-
 <section class="sec svbg" id="services">
   <div class="si">
     <div class="sh reveal">
+      <div class="p2-tag p2-tag-build"><span aria-hidden="true">🏗️</span> <span class="en">Service group: Construction &amp; Interior</span><span class="ne np">सेवा समूह: निर्माण तथा इन्टेरियर</span></div>
       <div class="sey en">Our Expertise</div><div class="sey ne np">हाम्रो विशेषज्ञता</div>
-      <h2 class="stl en">Complete Solutions for <em>Your Dream</em></h2>
-      <h2 class="stl ne np">तपाईंको सपनाको <em>पूर्ण समाधान</em></h2>
-      <p class="sdesc en">Click any service to view full details, gallery &amp; get a quote instantly.</p>
-      <p class="sdesc ne np">कुनै पनि सेवामा क्लिक गर्नुस् — पूर्ण विवरण, ग्यालरी र कोट तुरुन्त पाउनुस्।</p>
+      <h2 class="stl en">Construction &amp; <em>Interior Services</em></h2>
+      <h2 class="stl ne np">निर्माण तथा <em>इन्टेरियर सेवाहरू</em></h2>
+      <p class="sdesc en">From foundation to finishing, by one team. Tap any service for full details, photos and a free quote.</p>
+      <p class="sdesc ne np">जगदेखि फिनिसिङसम्म, एउटै टिमबाट। कुनै पनि सेवामा थिच्नुहोस् — पूरा विवरण, फोटो र नि:शुल्क कोट पाउनुहोस्।</p>
     </div>
     <div class="svgrid" id="svcGrid"></div>
   </div>
@@ -6463,5 +6485,29 @@ html body .ba-item .ba-tag{color:#fff!important;-webkit-text-fill-color:#fff!imp
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",watch);else watch();
 })();
 </script>
+<style id="prkTwoGroups">
+/* Two service groups (2026-12-15): chooser at the top of the first section + a group tag above each
+   group's heading. Cards are dark with white text, so they read the same in every theme. */
+.p2-wrap{margin:0 auto 56px;max-width:1100px}
+.p2-h{font-family:var(--fd,serif);font-size:clamp(1.35rem,3.4vw,2rem);line-height:1.25;text-align:center;margin:0 0 22px;color:inherit}
+.p2-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.p2-card{display:flex;flex-direction:column;gap:10px;padding:24px 22px;border-radius:20px;text-decoration:none!important;color:#fff!important;-webkit-text-fill-color:#fff;box-shadow:0 14px 36px rgba(15,35,71,.18);transition:transform .2s ease,box-shadow .2s ease;border:1px solid rgba(255,255,255,.12)}
+.p2-card:hover,.p2-card:focus-visible{transform:translateY(-3px);box-shadow:0 20px 44px rgba(15,35,71,.26)}
+.p2-card:focus-visible{outline:3px solid #f4d27a;outline-offset:3px}
+.p2-build{background:linear-gradient(140deg,#1a3a6e,#0f2347)}
+.p2-it{background:linear-gradient(140deg,#0e5a63,#0b2f3a)}
+.p2-ico{font-size:2rem;line-height:1}
+.p2-t{font-size:1.25rem;font-weight:800;letter-spacing:.2px}
+.p2-d{font-size:.92rem;line-height:1.55;opacity:.92}
+.p2-go{margin-top:auto;padding-top:6px;font-size:.88rem;font-weight:700;color:#f4d27a!important;-webkit-text-fill-color:#f4d27a}
+.p2-it .p2-go{color:#7fe3e0!important;-webkit-text-fill-color:#7fe3e0}
+.p2-tag{display:flex;width:fit-content;align-items:center;gap:6px;margin:0 auto 14px;padding:6px 14px;border-radius:999px;font-size:.78rem;font-weight:800;letter-spacing:.3px;color:#fff!important;-webkit-text-fill-color:#fff}
+.p2-tag *{color:inherit!important;-webkit-text-fill-color:inherit}
+.p2-tag-build{background:#1a3a6e}
+.p2-tag-it{background:#0e5a63}
+#it-group{scroll-margin-top:130px}
+@media (max-width:700px){.p2-grid{grid-template-columns:1fr}.p2-wrap{margin-bottom:40px}.p2-card{padding:20px 18px}}
+@media (prefers-reduced-motion:reduce){.p2-card{transition:none}.p2-card:hover{transform:none}}
+</style>
 </body>
 </html>
