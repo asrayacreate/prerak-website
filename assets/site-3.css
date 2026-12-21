@@ -1,0 +1,92 @@
+/* ===== <style id="prkGalleryFix"> ===== */
+
+/* Gallery: grid items are stretched to the row height, and with aspect-ratio set the browser
+   then derived their WIDTH from that height — the 2-row "tall" card spilled ~130px over the
+   next column, and a square next to a "wide" card poked ~15px out of the grid. Above the
+   mobile breakpoint, pin every card's width to its grid area, and let the tall card simply
+   fill its 2-row area (min-height keeps it sensible when a filter leaves it alone).
+   The photo is taken out of flow so it always covers the whole card: as a flex item it
+   kept its own landscape ratio and left an empty band under it (and can't inflate rows). */
+#projGrid .pi>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (min-width:769px){
+  #projGrid .pi{width:100%;min-width:0}
+  #projGrid .pi.tall{aspect-ratio:auto;min-height:480px}
+}
+
+/* ===== <style id="prkContactFormCss"> ===== */
+
+/* ═══ Contact form: strict validation + Firebase success / error states ═══ */
+#prkContactForm{position:relative}
+#prkContactForm .cf-sub{font-size:.78rem;color:#6b7280;margin:0 0 16px;line-height:1.45}
+#prkContactForm .cf-req{color:#dc2626;margin-left:3px;font-weight:800}
+#prkContactForm .cf-invalid{border-color:#dc2626!important;background:#fff6f6!important;box-shadow:0 0 0 3px rgba(220,38,38,.12)!important}
+#prkContactForm .cf-valid{border-color:#16a34a!important}
+#prkContactForm .cf-err{display:none;align-items:flex-start;gap:6px;margin:6px 2px 0;font-size:.74rem;line-height:1.4;color:#b91c1c;font-weight:600}
+#prkContactForm .cf-err.show{display:flex;animation:cfErrIn .18s ease}
+#prkContactForm .cf-err::before{content:"!";flex:0 0 16px;height:16px;border-radius:50%;background:#dc2626;color:#fff;font-size:.64rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+#prkContactForm .cf-meta{display:flex;align-items:flex-start;gap:10px}
+#prkContactForm .cf-count{margin:6px 2px 0 auto;font-size:.68rem;color:#6b7280;white-space:nowrap;font-variant-numeric:tabular-nums}
+#prkContactForm .cf-count.low{color:#b45309}
+#prkContactForm .cf-hp{position:absolute!important;left:-9999px!important;top:auto;width:1px;height:1px;overflow:hidden}
+#prkContactForm .cf-summary{display:none;margin:14px 0 0;padding:10px 12px;border-radius:10px;background:#fef2f2;border:1px solid #fecaca;color:#991b1b;font-size:.8rem;font-weight:600;line-height:1.4}
+#prkContactForm .cf-summary.show{display:block;animation:cfErrIn .18s ease}
+#prkContactForm .cf-note{margin:12px 0 0;font-size:.72rem;color:#6b7280;line-height:1.45}
+#prkContactForm .cf-note a{color:inherit;text-decoration:underline}
+#prkContactForm.cf-shake{animation:cfShake .42s ease}
+#prkContactForm button.is-loading{opacity:.85;cursor:progress;pointer-events:none}
+#prkContactForm .cf-spin{width:16px;height:16px;border:2px solid rgba(255,255,255,.45);border-top-color:#fff;border-radius:50%;display:inline-block;animation:cfSpin .7s linear infinite;vertical-align:-3px}
+/* result overlay (sits on top of the form card) */
+#prkContactForm .cf-status{position:absolute;inset:0;z-index:6;border-radius:inherit;display:flex;align-items:center;justify-content:center;padding:24px 18px;background:rgba(255,255,255,.97);opacity:0;transition:opacity .25s ease}
+#prkContactForm .cf-status[hidden]{display:none}
+#prkContactForm .cf-status.show{opacity:1}
+#prkContactForm .cf-card{width:100%;max-width:400px;text-align:center;transform:translateY(8px);transition:transform .3s cubic-bezier(.22,1,.36,1)}
+#prkContactForm .cf-status.show .cf-card{transform:none}
+#prkContactForm .cf-ico{width:76px;height:76px;margin:0 auto 16px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff}
+#prkContactForm .cf-ok .cf-ico{background:linear-gradient(135deg,#22c55e,#15803d);box-shadow:0 12px 30px rgba(22,163,74,.35),0 0 0 8px rgba(34,197,94,.12)}
+#prkContactForm .cf-bad .cf-ico{background:linear-gradient(135deg,#f87171,#b91c1c);box-shadow:0 12px 30px rgba(220,38,38,.3),0 0 0 8px rgba(239,68,68,.12)}
+#prkContactForm .cf-ico svg{width:38px;height:38px;fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+#prkContactForm .cf-ico path{stroke-dasharray:48;stroke-dashoffset:48;animation:cfDraw .5s .15s ease forwards}
+#prkContactForm .cf-title{font-family:var(--fd);font-size:1.55rem;font-weight:700;line-height:1.2;color:#0f2347!important;margin:0 0 8px}
+#prkContactForm .cf-text{font-size:.9rem;line-height:1.55;color:#374151!important;margin:0 0 6px}
+#prkContactForm .cf-hint{font-size:.78rem;color:#6b7280!important;margin:4px 0 0}
+#prkContactForm .cf-ref{display:inline-block;margin-top:10px;padding:5px 12px;border-radius:999px;background:#f1f5f9;border:1px dashed #cbd5e1;color:#1e293b!important;font:700 .76rem/1.2 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.5px}
+#prkContactForm .cf-acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+#prkContactForm .cf-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:10px 18px;border-radius:999px;border:1.5px solid transparent;font:700 .84rem/1 inherit;font-family:inherit;cursor:pointer;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s}
+#prkContactForm .cf-btn:hover{transform:translateY(-1px)}
+#prkContactForm .cf-btn:focus-visible{outline:3px solid rgba(26,58,110,.35);outline-offset:2px}
+#prkContactForm .cf-btn-pri{background:#1a3a6e;color:#fff!important;box-shadow:0 6px 16px rgba(26,58,110,.25)}
+#prkContactForm .cf-btn-wa{background:#22c55e;color:#fff!important;box-shadow:0 6px 16px rgba(34,197,94,.28)}
+#prkContactForm .cf-btn-ghost{background:transparent;border-color:#cbd5e1;color:#1f2937!important}
+/* the theme forces `span{color:#374151!important}`, so colour the bilingual spans explicitly */
+#prkContactForm .cf-err,#prkContactForm .cf-err *{color:#b91c1c!important;-webkit-text-fill-color:#b91c1c!important}
+#prkContactForm .cf-summary,#prkContactForm .cf-summary *{color:#991b1b!important;-webkit-text-fill-color:#991b1b!important}
+#prkContactForm .cf-title *{color:#0f2347!important;-webkit-text-fill-color:#0f2347!important}
+#prkContactForm .cf-text *{color:#374151!important;-webkit-text-fill-color:#374151!important}
+#prkContactForm .cf-text b{color:#0f2347!important;-webkit-text-fill-color:#0f2347!important}
+#prkContactForm .cf-hint *,#prkContactForm .cf-sub *,#prkContactForm .cf-note *,#prkContactForm .cf-count{color:#6b7280!important;-webkit-text-fill-color:#6b7280!important}
+#prkContactForm .cf-count.low{color:#b45309!important;-webkit-text-fill-color:#b45309!important}
+#prkContactForm .cf-ref *{color:#1e293b!important;-webkit-text-fill-color:#1e293b!important}
+#prkContactForm .cf-btn-pri *,#prkContactForm .cf-btn-wa *{color:#fff!important;-webkit-text-fill-color:#fff!important}
+#prkContactForm .cf-btn-ghost *{color:#1f2937!important;-webkit-text-fill-color:#1f2937!important}
+html[data-t="dark"] #prkContactForm .cf-title *,html[data-t="dark"] #prkContactForm .cf-text b{color:#fbf4e8!important;-webkit-text-fill-color:#fbf4e8!important}
+html[data-t="dark"] #prkContactForm .cf-text *{color:rgba(251,244,232,.85)!important;-webkit-text-fill-color:rgba(251,244,232,.85)!important}
+html[data-t="dark"] #prkContactForm .cf-hint *,html[data-t="dark"] #prkContactForm .cf-sub *,html[data-t="dark"] #prkContactForm .cf-note *,html[data-t="dark"] #prkContactForm .cf-count{color:rgba(251,244,232,.6)!important;-webkit-text-fill-color:rgba(251,244,232,.6)!important}
+html[data-t="dark"] #prkContactForm .cf-ref *,html[data-t="dark"] #prkContactForm .cf-btn-ghost *{color:#fbf4e8!important;-webkit-text-fill-color:#fbf4e8!important}
+html[data-t="dark"] #prkContactForm .cf-err,html[data-t="dark"] #prkContactForm .cf-err *{color:#fca5a5!important;-webkit-text-fill-color:#fca5a5!important}
+html[data-t="dark"] #prkContactForm .cf-summary,html[data-t="dark"] #prkContactForm .cf-summary *{color:#fecaca!important;-webkit-text-fill-color:#fecaca!important}
+html[data-t="dark"] #prkContactForm .cf-status{background:rgba(24,22,20,.97)}
+html[data-t="dark"] #prkContactForm .cf-title{color:#fbf4e8!important}
+html[data-t="dark"] #prkContactForm .cf-text{color:rgba(251,244,232,.85)!important}
+html[data-t="dark"] #prkContactForm .cf-hint,html[data-t="dark"] #prkContactForm .cf-sub,html[data-t="dark"] #prkContactForm .cf-note,html[data-t="dark"] #prkContactForm .cf-count{color:rgba(251,244,232,.6)!important}
+html[data-t="dark"] #prkContactForm .cf-ref{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.2);color:#fbf4e8!important}
+html[data-t="dark"] #prkContactForm .cf-btn-ghost{border-color:rgba(255,255,255,.25);color:#fbf4e8!important}
+html[data-t="dark"] #prkContactForm .cf-invalid{background:rgba(220,38,38,.08)!important}
+html[data-t="dark"] #prkContactForm .cf-err{color:#fca5a5}
+html[data-t="dark"] #prkContactForm .cf-summary{background:rgba(220,38,38,.12);border-color:rgba(248,113,113,.35);color:#fecaca}
+@media (max-width:600px){#prkContactForm .cf-status{align-items:flex-start;padding-top:48px}#prkContactForm .cf-title{font-size:1.35rem}}
+@keyframes cfErrIn{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
+@keyframes cfShake{0%,100%{transform:none}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}
+@keyframes cfSpin{to{transform:rotate(360deg)}}
+@keyframes cfDraw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){#prkContactForm.cf-shake,#prkContactForm .cf-err.show,#prkContactForm .cf-summary.show{animation:none}#prkContactForm .cf-ico path{animation:none;stroke-dashoffset:0}#prkContactForm .cf-status,#prkContactForm .cf-card{transition:none}}
+
