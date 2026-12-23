@@ -108,7 +108,7 @@ html.prk-dev #prkBuildBadge{display:inline-flex!important}
 </style>
 <script id="apBuildBannerGateJs">
 /* change the build label here only */
-window.PRK_BUILD="PRK-PERF · 2026-12-21b";
+window.PRK_BUILD="PRK-SVCPAGES · 2026-12-23";
 window.PRK_DEV=(function(){try{var h=location.hostname;return location.protocol==="file:"||h==="localhost"||h==="127.0.0.1"||h==="::1"||h==="[::1]"||/\.local$/.test(h)}catch(e){return false}})();
 if(window.PRK_DEV){
   document.documentElement.classList.add("prk-dev","prk-local");
@@ -1279,6 +1279,16 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
       <p class="sdesc ne np">जगदेखि फिनिसिङसम्म, एउटै टिमबाट। कुनै पनि सेवामा थिच्नुहोस् — पूरा विवरण, फोटो र नि:शुल्क कोट पाउनुहोस्।</p>
     </div>
     <div class="svgrid" id="svcGrid"></div>
+    <nav class="prk-svc-pages" aria-label="Service pages">
+      <span class="prk-svc-pages-t"><span class="en">Read more about each service:</span><span class="ne np">हरेक सेवाको पूरा जानकारी:</span></span>
+      <a href="/building-construction-hetauda/"><span aria-hidden="true">🏗️</span> <span class="en">Building Construction</span><span class="ne np">भवन निर्माण</span></a>
+      <a href="/interior-design-hetauda/"><span aria-hidden="true">🛋️</span> <span class="en">Interior Design</span><span class="ne np">इन्टेरियर डिजाइन</span></a>
+      <a href="/upvc-windows-hetauda/"><span aria-hidden="true">🪟</span> <span class="en">UPVC Windows &amp; Doors</span><span class="ne np">UPVC झ्याल र ढोका</span></a>
+      <a href="/gypsum-ceiling-hetauda/"><span aria-hidden="true">🪨</span> <span class="en">Gypsum Ceiling &amp; Partition</span><span class="ne np">जिप्सम सिलिङ र पार्टिशन</span></a>
+      <a href="/plumbing-hetauda/"><span aria-hidden="true">🔧</span> <span class="en">Plumbing</span><span class="ne np">प्लम्बिङ</span></a>
+      <a href="/electrical-hetauda/"><span aria-hidden="true">⚡</span> <span class="en">Electrical Work</span><span class="ne np">इलेक्ट्रिकल काम</span></a>
+      <a href="/solar-water-heater-hetauda/"><span aria-hidden="true">☀️</span> <span class="en">Solar Water Heater &amp; Solar Systems</span><span class="ne np">सोलार वाटर हिटर र सोलार प्रणाली</span></a>
+    </nav>
   </div>
 </section>
 
@@ -2034,12 +2044,13 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
         <h4 class="ft-pro-head" aria-level="3"><span class="en">Our Services</span><span class="ne np">हाम्रा सेवाहरू</span></h4>
         <ul class="ft-pro-list">
           <li><a href="#it-solutions"><span class="en">Software &amp; IT Solutions</span><span class="ne np">सफ्टवेयर तथा IT समाधान</span></a></li>
-          <li><a href="#services"><span class="en">Building Construction</span><span class="ne np">भवन निर्माण</span></a></li>
-          <li><a href="#services"><span class="en">Interior Design</span><span class="ne np">इन्टेरियर डिजाइन</span></a></li>
-          <li><a href="#services"><span class="en">UPVC & Aluminum</span><span class="ne np">UPVC र Aluminum</span></a></li>
-          <li><a href="#services"><span class="en">Gypsum Ceiling</span><span class="ne np">जिप्सम सिलिङ</span></a></li>
-          <li><a href="#services"><span class="en">Plumbing & Electrical</span><span class="ne np">Plumbing र Electrical</span></a></li>
-          <li><a href="#services"><span class="en">Solar Water Heater &amp; Geyser</span><span class="ne np">सोलार वाटर हिटर र गिजर</span></a></li>
+          <li><a href="/building-construction-hetauda/"><span class="en">Building Construction</span><span class="ne np">भवन निर्माण</span></a></li>
+          <li><a href="/interior-design-hetauda/"><span class="en">Interior Design</span><span class="ne np">इन्टेरियर डिजाइन</span></a></li>
+          <li><a href="/upvc-windows-hetauda/"><span class="en">UPVC & Aluminum</span><span class="ne np">UPVC र Aluminum</span></a></li>
+          <li><a href="/gypsum-ceiling-hetauda/"><span class="en">Gypsum Ceiling</span><span class="ne np">जिप्सम सिलिङ</span></a></li>
+          <li><a href="/plumbing-hetauda/"><span class="en">Plumbing</span><span class="ne np">प्लम्बिङ</span></a></li>
+          <li><a href="/electrical-hetauda/"><span class="en">Electrical Work</span><span class="ne np">इलेक्ट्रिकल काम</span></a></li>
+          <li><a href="/solar-water-heater-hetauda/"><span class="en">Solar Water Heater &amp; Geyser</span><span class="ne np">सोलार वाटर हिटर र गिजर</span></a></li>
           <li><a href="#services"><span class="en">Material Supply</span><span class="ne np">सामग्री आपूर्ति</span></a></li>
         </ul>
       </div>
@@ -4601,5 +4612,38 @@ html body .ba-item .ba-tag{color:#fff!important;-webkit-text-fill-color:#fff!imp
 @media (max-width:700px){.p2-grid{grid-template-columns:1fr}.p2-wrap{margin-bottom:40px}.p2-card{padding:20px 18px}}
 @media (prefers-reduced-motion:reduce){.p2-card{transition:none}.p2-card:hover{transform:none}}
 </style>
+<!-- 2026-12-23: service cards link to the service landing pages (cards are drawn by renderServices, so links are added after each draw) -->
+<style id="prkSvcPagesCss">
+.prk-svc-pages{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:26px}
+.prk-svc-pages-t{flex-basis:100%;text-align:center;font-weight:700;font-size:.92rem;color:var(--mt)}
+.prk-svc-pages a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border:1px solid rgba(212,166,74,.55);border-radius:999px;font-size:.88rem;font-weight:700;text-decoration:none;color:#f5ede0}
+.prk-svc-pages a:hover,.prk-svc-pages a:focus-visible{background:rgba(212,166,74,.18)}
+html[data-t="corporate"] .prk-svc-pages a{color:#0f2347;background:#fff}
+html[data-t="corporate"] .prk-svc-pages a:hover,html[data-t="corporate"] .prk-svc-pages a:focus-visible{background:#fbf3e1}
+.svc .prk-svc-more{display:flex;align-items:center;min-height:40px;margin-top:6px;font-size:.86rem;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:#f4c468}
+html[data-t="corporate"] .svc .prk-svc-more{color:#1a3a6e}
+</style>
+<script id="prkSvcPages">
+(function(){"use strict";
+var MAP=[[/construction/i,"building-construction-hetauda"],[/interior/i,"interior-design-hetauda"],[/upvc|alumin/i,"upvc-windows-hetauda"],[/gypsum/i,"gypsum-ceiling-hetauda"],[/plumb/i,"plumbing-hetauda"],[/electric/i,"electrical-hetauda"],[/solar|geyser/i,"solar-water-heater-hetauda"]];
+function add(){
+  document.querySelectorAll("#svcGrid>.svc").forEach(function(c){
+    if(c.querySelector(".prk-svc-more"))return;
+    var h=c.querySelector("h3 .en"),b=c.querySelector(".svc-b"),nm=h?h.textContent:"";
+    var m=b&&MAP.filter(function(x){return x[0].test(nm)})[0];if(!m)return;
+    var a=document.createElement("a");a.className="prk-svc-more";a.href="/"+m[1]+"/";
+    a.innerHTML='<span class="en">Full page: '+h.innerHTML+' →</span><span class="ne np">पूरा जानकारीको पेज →</span>';
+    /* the card itself opens the details popup on click/Enter */
+    a.addEventListener("click",function(e){e.stopPropagation()});
+    a.addEventListener("keydown",function(e){e.stopPropagation()});
+    b.appendChild(a);
+  });
+  try{if(typeof applyLang==="function")applyLang()}catch(e){}
+}
+function start(){var g=document.getElementById("svcGrid");if(!g)return;add();
+  if(window.MutationObserver)new MutationObserver(add).observe(g,{childList:true})}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",start);else start();
+})();
+</script>
 </body>
 </html>

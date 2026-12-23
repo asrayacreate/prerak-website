@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://prerakmultipurpose.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://prerakmultipurpose.com/building-construction-hetauda/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://prerakmultipurpose.com/interior-design-hetauda/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -36,7 +36,7 @@
   </url>
   <url>
     <loc>https://prerakmultipurpose.com/upvc-windows-hetauda/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -45,11 +45,38 @@
   </url>
   <url>
     <loc>https://prerakmultipurpose.com/gypsum-ceiling-hetauda/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://prerakmultipurpose.com/img/eb6c7e54ce8d.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://prerakmultipurpose.com/plumbing-hetauda/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://prerakmultipurpose.com/img/b2c51636ddca.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://prerakmultipurpose.com/electrical-hetauda/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://prerakmultipurpose.com/img/d69dd51e8e57.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://prerakmultipurpose.com/solar-water-heater-hetauda/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://prerakmultipurpose.com/img/fa15b20233c3.webp</image:loc>
     </image:image>
   </url>
   <url>
