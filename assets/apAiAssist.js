@@ -20,12 +20,13 @@ var hist=[],sent=0,lastSend=0,busy=false;
    "ne" Devanagari Nepali · "rom" Nepali typed in Roman letters · "en" English.
    Decided from the user's message only — never from the site's EN/NE switch. */
 var PLG="ne";
-var PROM={ko:1,ma:1,ho:1,cha:1,chha:1,xa:1,chaina:1,chhaina:1,hunchha:1,huncha:1,hunxa:1,kati:1,kasari:1,kaha:1,kahile:1,kaile:1,kun:1,ke:1,kina:1,garnu:1,garne:1,garna:1,gardinu:1,garchha:1,garcha:1,garxa:1,garnuhunchha:1,garnuhuncha:1,garnuhos:1,garnus:1,malai:1,mero:1,hamro:1,tapai:1,tapain:1,tapaiko:1,hajur:1,ghar:1,banauna:1,banaune:1,lagcha:1,lagchha:1,lagxa:1,parcha:1,parchha:1,paisa:1,sakincha:1,sakinchha:1,milcha:1,milchha:1,chahiyo:1,chaiyo:1,chahincha:1,dinus:1,dinuhos:1,ra:1,pani:1,ani:1,ki:1,hola:1,thiyo:1,chu:1,chhu:1,xu:1,kaam:1,kam:1,sasto:1,mahango:1,bhayo:1,vayo:1,dekhi:1,samma:1,ahile:1,aaja:1,bholi:1,thau:1,thegana:1,sampark:1,khulcha:1,khulchha:1,baje:1,rakhnu:1,lagaune:1,lagaunu:1,jadan:1,mulya:1,bhanda:1,ramro:1,sabai:1,yo:1,tyo:1};
+var PROM={ko:1,ma:1,ho:1,cha:1,chha:1,xa:1,chaina:1,chhaina:1,hunchha:1,huncha:1,hunxa:1,kati:1,kasari:1,kaha:1,kahile:1,kaile:1,kun:1,ke:1,kina:1,garnu:1,garne:1,garna:1,gardinu:1,garchha:1,garcha:1,garxa:1,garnuhunchha:1,garnuhuncha:1,garnuhos:1,garnus:1,malai:1,mero:1,hamro:1,tapai:1,tapain:1,tapaiko:1,hajur:1,ghar:1,banauna:1,banaune:1,lagcha:1,lagchha:1,lagxa:1,parcha:1,parchha:1,paisa:1,sakincha:1,sakinchha:1,milcha:1,milchha:1,chahiyo:1,chaiyo:1,chahincha:1,dinus:1,dinuhos:1,ra:1,pani:1,ani:1,ki:1,hola:1,thiyo:1,chu:1,chhu:1,xu:1,kaam:1,kam:1,sasto:1,mahango:1,bhayo:1,vayo:1,dekhi:1,samma:1,ahile:1,aaja:1,bholi:1,thau:1,thegana:1,sampark:1,khulcha:1,khulchha:1,baje:1,rakhnu:1,lagaune:1,lagaunu:1,jadan:1,mulya:1,bhanda:1,ramro:1,sabai:1,yo:1,tyo:1,sewa:1,seva:1,sewaharu:1,sevaharu:1,haru:1,lai:1,bata:1,kasto:1,barema:1,dinuhunchha:1,dinuhuncha:1,dinuhunxa:1,dinchha:1,dincha:1,garxau:1,garchhau:1};
 function plangOf(t){t=String(t||"");
   var dev=(t.match(/[\u0900-\u097F]/g)||[]).length,lat=(t.match(/[A-Za-z]/g)||[]).length;
   if(dev&&dev>=lat*0.5)return "ne";
   if(!lat)return dev?"ne":"en";
   var w=t.toLowerCase().match(/[a-z]+/g)||[],h=0;for(var i=0;i<w.length;i++){if(PROM[w[i]])h++}
+  if(/\bk\s+k\b/i.test(t))h+=2; /* "k k" (= what all) is only ever Nepali; a single k may be "50k" */
   return (h>=2||(h>=1&&w.length<=3))?"rom":"en"}
 function pT(en,ne,rom){return PLG==="en"?en:PLG==="rom"?(rom||ne):ne}
 window.prkLangOf=plangOf;
