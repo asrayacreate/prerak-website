@@ -19,6 +19,7 @@ var SUB=[
   ["सोलार जडान · २०% सरकारी अनुदान","सोलार वाटर हिटर र गिजर जडान"],
   ["Construction · Interior · UPVC · Solar — All in One","Construction · Interior · UPVC · Solar Heater — All in One"],
   ["Construction · Interior · UPVC · Solar Heater — All in One","Construction · Interior · UPVC · Solar Heater · Software & IT — All in One"],
+  ["Renovation & Material Supply, delivered by one accountable team","Renovation & Material Supply, plus Software & IT Solutions — delivered by one accountable team"],
   ["LED lighting र solar connection","LED lighting"],
   ["MCB प्यानल, LED लाइटिङ र सोलार जडान","MCB प्यानल र LED लाइटिङ"],
   ["Solar · Battery · Inverter Systems","Solar Water Heaters · Geysers · Hot-water Piping"],

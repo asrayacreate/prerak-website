@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://prerakmultipurpose.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -17,8 +17,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://prerakmultipurpose.com/software-it-solutions-hetauda/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://prerakmultipurpose.com/og-logo.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://prerakmultipurpose.com/building-construction-hetauda/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -27,7 +36,7 @@
   </url>
   <url>
     <loc>https://prerakmultipurpose.com/interior-design-hetauda/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -36,7 +45,7 @@
   </url>
   <url>
     <loc>https://prerakmultipurpose.com/upvc-windows-hetauda/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -45,7 +54,7 @@
   </url>
   <url>
     <loc>https://prerakmultipurpose.com/gypsum-ceiling-hetauda/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -54,7 +63,7 @@
   </url>
   <url>
     <loc>https://prerakmultipurpose.com/plumbing-hetauda/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -63,7 +72,7 @@
   </url>
   <url>
     <loc>https://prerakmultipurpose.com/electrical-hetauda/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -72,7 +81,7 @@
   </url>
   <url>
     <loc>https://prerakmultipurpose.com/solar-water-heater-hetauda/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>

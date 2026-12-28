@@ -1,3 +1,45 @@
+── 🧭 नयाँ (2026-12-28, build PRK-ITPAGE · 2026-12-28): menu, IT को page, CRM ──
+📱 फोनको ☰ menu: थिच्दा menu header को पट्टीभित्रै काटिन्थ्यो र कुनै link
+   थिच्न मिल्दैनथ्यो (header को blur effect ले)। अब पूरै खुल्छ, सबै link
+   चल्छन्। Menu खुला हुँदा सूचना पट्टी र तैरिने बटनले छोप्दैनन्।
+📲 Tablet (769–1023px): "Free Quote", फोन, chat, EN/NE बटन दायाँतिर बाहिर
+   जान्थे। अब फोनजस्तै ☰ menu आउँछ र सबै बटन देखिन्छन्। (CSS: prkTabletNav)
+💻 Laptop/desktop (1024px+): काम नलाग्ने ☰ बटन हटाइयो (थिच्दा scroll मात्र
+   रोकिन्थ्यो); पूरा menu माथि नै देखिन्छ।
+🌐 नयाँ page: /software-it-solutions-hetauda/ — स्मार्ट बोर्ड, CCTV,
+   नेटवर्किङ, सफ्टवेयर, UPS/सोलार र हाम्रा ६ एप। होमपेजको IT सेक्सन, अरू ७
+   service page, sitemap.xml र llms.txt मा link छ।
+📇 Admin CRM: सेवाको सूची अब contact form सँग ठ्याक्कै मिल्छ (१५ वटै)। पुराना
+   नाम भएका lead edit गर्दा सेवा खाली हुँदैन (prkCrmSvcKeep)।
+   ⚠️ #cf-service मा सेवा थप्दा #crm-svc मा पनि थप्नुहोस्।
+🏷️ Hero को विवरण लाइनमा "Software & IT Solutions" थपियो (EN/NE)। पहिले save
+   भएको पुरानो लाइन पनि आफैँ नयाँ हुन्छ; Admin ले आफैँ लेखेको लाइन बदलिँदैन।
+🤖 Chatbot: "sewa k k chha?" जस्ता छोटा Roman नेपाली प्रश्नको जवाफ Roman
+   नेपालीमै आउँछ।
+📣 Sahayak (दुवै): "CCTV/स्मार्ट बोर्ड जडान" र "सफ्टवेयर/एप/वेबसाइट" विकल्प।
+📄 ७ service page: IT को link र छुटेका नेपाली लेख (फोन, ठेगाना, होम)।
+🔢 sw.js cache prerak-cache-v17।
+🛡️ नछोइएका: hero शीर्षक, static stats 500+/13+, Firebase Auth, Super Admin
+   gate, apWaBridge, apOtpDebugGuard, apHydrationHeal, hero stats sync, html
+   lang="ne", सूचना पट्टी, section को क्रम र रङ, Ganak बटन।
+
+
+── 📚 2026-12-15 देखि 12-25 सम्मका काम (पहिले यहाँ लेख्न छुटेका) ──
+• 12-15 (z40): साना फोनमा ☰ बटन header मै अटाउने बनाइयो; मूल्य सेक्सनको
+  काटिएको "पुरानो मूल्य" visitor लाई देखाइँदैन; सुनौलो अक्षर गाढा; GA4 का
+  lead event तयार (असली Measurement ID राखेपछि मात्र केही पठाउँछ)।
+• 12-15 (z41): दुई सेवा समूह छुट्याइयो — "निर्माण तथा इन्टेरियर" र
+  "सफ्टवेयर तथा IT" (IT सेक्सनको माथि दुई card, prkTwoGroups)।
+• 12-21: Google का लागि — schema मा स्थापना वर्ष, कार्यालय फोन र Facebook
+  page; छोटो meta description; llms.txt; hero मुनि "हेटौंडामा निर्माण तथा
+  इन्टेरियर कम्पनी" लाइन; निर्माण, इन्टेरियर, UPVC र जिप्समका page।
+• 12-21: ठूला CSS/JS index.html बाट assets/ मा सारिए (index.html 1.25MB →
+  375KB)। ⚠️ assets/ को file बदल्दा index.html मा त्यसको ?v= पनि बदल्नुहोस्।
+• 12-23 (SVCPAGES): प्लम्बिङ, इलेक्ट्रिकल र सोलारका page; होमपेजका service
+  card र footer बाट यी page मा link।
+• 12-25: "बोल्ने सूचना" app को गोपनीयता page (privacy-bolne-suchana.html)।
+
+
 ── 📢 नयाँ (2026-12, build PRK-PERF · 2026-07-10z39): माथिको सूचना पट्टी ──
 📋 सबै सेवा: पट्टीमा अब क्रमशः — 💻 नयाँ: सफ्टवेयर तथा IT समाधान, 🖥️ स्मार्ट
    बोर्ड/CCTV/नेटवर्किङ/बायोमेट्रिक/UPS-सोलार (दुवै IT सेक्सनको link), Admin
