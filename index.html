@@ -4656,7 +4656,8 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
      From 1024px the full menu is in the bar, so the ☰ button (which only locked the page scroll) is hidden. -->
 <style id="prkTabletNav">
 @media (max-width:1023px){
-  html body:not(.admin-mode) #mainNav{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  /* id twice: the scrolled header (.nav.sc) has a stronger blur rule, which clipped the open menu again */
+  html body:not(.admin-mode) nav#mainNav#mainNav.nav{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
   html.prk-nav-open body:not(.admin-mode) #mainNav{z-index:100500!important}
   html.prk-nav-open body:not(.admin-mode) :is(#prkITStrip,#prkIT,#prkITPanel,#prkFabWrap){visibility:hidden!important}
   html[data-t="dark"] body:not(.admin-mode) #mainNav,html[data-t="saffron"] body:not(.admin-mode) #mainNav{background:linear-gradient(180deg,rgba(12,9,6,.98),rgba(12,9,6,.95))!important}
