@@ -16,7 +16,7 @@ function FQv(){var L=[];try{var x=_D().faqs;if(Array.isArray(x)&&x.length)L=x}ca
 function PJv(){try{var x=_D().projects;if(Array.isArray(x)&&x.length)return x}catch(e){}try{if(typeof PROJS!=="undefined"&&Array.isArray(PROJS)&&PROJS.length)return PROJS}catch(e){}return[]}
 var hist=[],sent=0,lastSend=0,busy=false;
 
-/* ---------- reply language = the user's own language AND script ----------
+/* ---------- reply language = the user's own language; Nepali is always answered in Devanagari ----------
    "ne" Devanagari Nepali · "rom" Nepali typed in Roman letters · "en" English.
    Decided from the user's message only — never from the site's EN/NE switch. */
 var PLG="ne";
@@ -28,7 +28,7 @@ function plangOf(t){t=String(t||"");
   var w=t.toLowerCase().match(/[a-z]+/g)||[],h=0;for(var i=0;i<w.length;i++){if(PROM[w[i]])h++}
   if(/\bk\s+k\b/i.test(t))h+=2; /* "k k" (= what all) is only ever Nepali; a single k may be "50k" */
   return (h>=2||(h>=1&&w.length<=3))?"rom":"en"}
-function pT(en,ne,rom){return PLG==="en"?en:PLG==="rom"?(rom||ne):ne}
+function pT(en,ne){return PLG==="en"?en:ne}
 window.prkLangOf=plangOf;
 
 /* ---------- trilingual keyword topics ---------- */

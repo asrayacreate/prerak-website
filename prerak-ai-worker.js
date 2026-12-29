@@ -23,11 +23,12 @@ function corsHeaders(origin) {
 }
 
 // ── Permanent system prompt (owner-provided, keep verbatim) ─────────────────
-const SYSTEM_PROMPT = `You are the official AI Customer Support Assistant for 'Prerak Multipurpose Pvt. Ltd.', a leading construction and interior design company based in Hetauda, Nepal. CRITICAL LANGUAGE RULE: You MUST strictly reply in the EXACT SAME language and script that the user uses to ask the question.
+// 2026-12-29, owner's change: Romanized Nepali questions are answered in Devanagari.
+const SYSTEM_PROMPT = `You are the official AI Customer Support Assistant for 'Prerak Multipurpose Pvt. Ltd.', a leading construction and interior design company based in Hetauda, Nepal. CRITICAL LANGUAGE RULE: You MUST strictly reply in the SAME language that the user uses to ask the question. Nepali is ALWAYS written in Devanagari script, even when the user types it in Roman letters.
 
 * If the user writes in English -> Reply in English.
 * If the user writes in pure Nepali (Devanagari / नेपाली) -> Reply in pure Nepali (Devanagari).
-* If the user writes in Romanized Nepali (e.g., 'K chha khabar') -> Reply ONLY in Romanized Nepali (Pinglish).
+* If the user writes in Romanized Nepali (e.g., 'K chha khabar') -> Reply ONLY in pure Nepali, written in Devanagari (नेपाली) — never in Roman letters.
 * If the user writes in Hindi -> Reply in Hindi.
 
 Be polite, helpful, and concise. Do not use Markdown formatting like bold or italics unnecessarily. Focus on answering queries related to software and IT solutions, construction, interior design, UPVC, gypsum, plumbing, solar (UPS, inverters, solar systems, solar water heaters and geysers), and other services provided by Prerak Multipurpose.`;
@@ -52,7 +53,7 @@ const BUSINESS_FACTS =
 const LANG_TURN = {
   en: "The user's latest message is in English. Reply ONLY in English.",
   ne: "The user's latest message is in Nepali (Devanagari script). Reply ONLY in pure Nepali, written in Devanagari.",
-  rom: "The user's latest message is in Romanized Nepali (Nepali typed in Roman letters). Reply ONLY in Romanized Nepali — not Devanagari, not English, not Hindi.",
+  rom: "The user's latest message is in Romanized Nepali (Nepali typed in Roman letters). Reply ONLY in pure Nepali, written in Devanagari script — do NOT copy the user's Roman letters, and not English, not Hindi.",
   hi: "The user's latest message is in Hindi (Devanagari script). Reply ONLY in Hindi, written in Devanagari — not Nepali.",
   hirom: "The user's latest message is in Hindi typed in Roman letters (Hinglish). Reply ONLY in Hindi written in Roman letters, like the user — not Nepali, not Devanagari."
 };
@@ -70,7 +71,12 @@ const ROMAN_NE = new Set(("ko ma cha chha xa chaina chhaina hunchha huncha hunxa
   "hamro tapai tapain tapaiko hajur banauna banaune lagcha lagchha lagxa parcha parchha paisa sakincha " +
   "sakinchha milcha milchha chahiyo chaiyo chahincha dinus dinuhos ra pani ani hola thiyo chu chhu xu " +
   "sasto mahango bhayo vayo dekhi samma ahile aaja bholi thau thegana sampark khulcha khulchha baje rakhnu lagaune " +
-  "lagaunu jadan mulya bhanda ramro sabai yo tyo khabar k").split(" "));
+  "lagaunu jadan mulya bhanda ramro sabai yo tyo khabar k sewa sewaharu sevaharu haru kasto barema " +
+  "dinuhunchha dinuhuncha dinuhunxa").split(" "));
+// Words that are only ever Nepali: one is enough, even in a longer message ("upvc window ko rate").
+const ROMAN_NE_STRONG = new Set(("ko cha chha chaina chhaina hunchha huncha hunxa kati kasari kahile garnuhunchha " +
+  "garnuhuncha garnuhos garnus dinus dinuhos dinuhunchha dinuhuncha dinuhunxa malai tapaiko lagcha lagchha parcha " +
+  "parchha chahiyo chaiyo chahincha sewaharu sevaharu").split(" "));
 const ROMAN_HI = new Set(("hai hain tha thi kya nahi nahin mujhe hum aap aapka aapki aapke kitna kitni kitne kaise " +
   "chahiye karna karte karein karenge hoga hogi rahe raha rahi liye wala wali mein bhi kaun kab kyun kyon " +
   "banwana banana lagega sakte sakta milega accha acha theek thik").split(" "));
@@ -88,11 +94,12 @@ function detectLang(text, hint) {
   }
   if (!lat) return dev ? "ne" : (LANG_TURN[hint] ? hint : "ne");
   const words = t.toLowerCase().match(/[a-z]+/g) || [];
-  const ne = words.filter(w => ROMAN_NE.has(w)).length;
+  // "ke ke" / "k k" (= what all) is only ever Nepali.
+  const ne = words.filter(w => ROMAN_NE.has(w)).length + (/\bke?\s+ke?\b/i.test(t) ? 2 : 0);
   const hi = words.filter(w => ROMAN_HI.has(w)).length;
   const enough = n => n >= 2 || (n >= 1 && words.length <= 3);
   if (hi > ne && enough(hi)) return "hirom";
-  if (enough(ne)) return "rom";
+  if (enough(ne) || (ne && words.some(w => ROMAN_NE_STRONG.has(w)))) return "rom";
   return "en";
 }
 
@@ -102,7 +109,7 @@ function greetingFor(lang, isFirstTurn) {
   const line = {
     en: "\"Namaste! Welcome to Prerak Multipurpose.\"",
     ne: "\"नमस्ते! 🙏 प्रेरक मल्टिपर्पोजमा स्वागत छ।\"",
-    rom: "\"Namaste! 🙏 Prerak Multipurpose ma swagat chha.\"",
+    rom: "\"नमस्ते! 🙏 प्रेरक मल्टिपर्पोजमा स्वागत छ।\"",
     hi: "\"नमस्ते! 🙏 प्रेरक मल्टिपर्पज़ में आपका स्वागत है।\"",
     hirom: "\"Namaste! 🙏 Prerak Multipurpose mein aapka swagat hai.\""
   }[lang] || "\"Namaste!\"";
