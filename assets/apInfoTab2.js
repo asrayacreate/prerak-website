@@ -11,8 +11,8 @@
     var pn=document.createElement("div");pn.id="prkITPanel";
     pn.innerHTML='<div class="pih"><span style="font-size:17px;">🏢</span><b>PRERAK — थप विवरण</b><button class="pix" type="button">✕</button></div>'
       +'<div class="pib">'
-      +'<div class="pirow"><span class="pic">💻</span><span><b>सफ्टवेयर तथा IT समाधान</b> — यान, Ganak, EstimatePro · स्मार्ट बोर्ड · CCTV · UPS/सोलार — <a href="#it-solutions" onclick="var p=document.getElementById(\'prkITPanel\');if(p)p.classList.remove(\'open\')" style="color:inherit;font-weight:800;text-decoration:underline">हेर्नुहोस्</a></span></div>'
       +'<div class="pirow"><span class="pic">🛠️</span><span><b>१० सेवा</b> — निर्माण · Interior · UPVC/Aluminum · Gypsum · Solar Water Heater · Plumbing · Electrical · Painting · Renovation · सामग्री आपूर्ति</span></div>'
+      +'<div class="pirow"><span class="pic">💻</span><span><b>सफ्टवेयर तथा IT समाधान</b> — यान, Ganak, EstimatePro · स्मार्ट बोर्ड · CCTV · UPS/सोलार — <a href="#it-solutions" onclick="var p=document.getElementById(\'prkITPanel\');if(p)p.classList.remove(\'open\')" style="color:inherit;font-weight:800;text-decoration:underline">हेर्नुहोस्</a></span></div>'
       +'<div class="pirow"><span class="pic">👷</span><span>हरेक site मा <b>engineer-निगरानी</b> · लिखित warranty</span></div>'
       +'<div class="pirow"><span class="pic">📍</span><span>'+addr+'</span></div>'
       +'<div class="pirow"><span class="pic">🕙</span><span>'+hrs+'</span></div>'
