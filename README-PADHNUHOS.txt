@@ -1,3 +1,12 @@
+── 🔢 नयाँ (2026-12-29): सेवाको क्रम ──
+१) निर्माण तथा इन्टेरियर, २) सफ्टवेयर तथा IT — सबै ठाउँमा यही क्रम।
+• होमपेज: hero पछि पहिले #services (माथि दुई card सहित), त्यसपछि #it-solutions।
+  पहिले #services भएको ठाउँमा लुकेको prk-parity छ, ताकि अरू section को रङ नफेरियोस्।
+• Menu, logo menu, footer, form/quote/CRM का सूची, FAQ, थप-विवरण panel, सूचना
+  पट्टी, service page र AI च्याट — सबैमा IT दोस्रो।
+• sw.js cache prerak-cache-v19।
+
+
 ── 🧭 नयाँ (2026-12-28, build PRK-ITPAGE · 2026-12-28): menu, IT को page, CRM ──
 📱 फोनको ☰ menu: थिच्दा menu header को पट्टीभित्रै काटिन्थ्यो र कुनै link
    थिच्न मिल्दैनथ्यो (header को blur effect ले)। अब पूरै खुल्छ, सबै link
