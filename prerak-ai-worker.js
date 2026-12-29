@@ -145,6 +145,31 @@ function toContents(messages, reminder) {
   return out;
 }
 
+// Google sometimes answers 503 "high demand" or hangs. Try up to 3 times, at most about
+// 19 seconds in all, so an answer still arrives before the website gives up (22 seconds).
+const TRY_LIMITS_MS = [8000, 6000, 4000];
+const RETRY_STATUS = new Set([500, 502, 503, 504]);
+
+async function callGemini(url, init) {
+  let last;
+  for (let i = 0; i < TRY_LIMITS_MS.length; i++) {
+    if (i) await new Promise(done => setTimeout(done, 400));
+    const isLast = i === TRY_LIMITS_MS.length - 1;
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), TRY_LIMITS_MS[i]);
+    try {
+      const r = await fetch(url, { ...init, signal: ctl.signal });
+      // Read the body inside the time limit too.
+      last = new Response(await r.text(), { status: r.status });
+      if (isLast || !RETRY_STATUS.has(r.status)) return last;
+    } catch (e) {
+      if (isLast) { if (last) return last; throw e; }
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const origin = request.headers.get("Origin") || "";
@@ -211,7 +236,7 @@ export default {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 
     try {
-      const r = await fetch(url, {
+      const r = await callGemini(url, {
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": apiKey },
         body: JSON.stringify({
