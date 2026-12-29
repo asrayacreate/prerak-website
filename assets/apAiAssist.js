@@ -52,8 +52,8 @@ function contactActs(){var c=C(),a=[];
   if(c.p1)a.push('<a href="tel:'+esc(c.p1)+'">📞 Call</a>');
   return a.length?'<div class="prkai-acts">'+a.join("")+"</div>":""}
 
-/* the list of services, Software & IT first */
-function svcListAnswer(){var sv=SVv();var list=sv.slice(0,12).map(function(s){return "• "+esc(s.nm||"")}).join("<br>");list="• "+pT("💻 Software & IT Solutions — Yaan, Ganak, EstimatePro, smart boards, CCTV, UPS/solar","💻 सफ्टवेयर तथा IT समाधान — यान, Ganak, EstimatePro, स्मार्ट बोर्ड, CCTV, UPS/सोलार","💻 Software tatha IT Samadhan — Yaan, Ganak, EstimatePro, smart board, CCTV, UPS/solar")+(list?"<br>"+list:"");return pT("Our services:","हाम्रा सेवाहरू:","Hamra sewaharu:")+"<br>"+list+"<br><br>"+pT("Type a service name to ask about it in detail.","कुनै सेवाको नाम लेखेर विस्तृत सोध्नुहोस्।","Kunai sewa ko naam lekhera bistrit sodhnuhos.")}
+/* the list of services: construction & interior first, Software & IT second */
+function svcListAnswer(){var sv=SVv();var list=sv.slice(0,12).map(function(s){return "• "+esc(s.nm||"")}).join("<br>");list=(list?"<b>"+pT("1. 🏗️ Construction & Interior","१. 🏗️ निर्माण तथा इन्टेरियर")+"</b><br>"+list+"<br><br><b>"+pT("2. ","२. "):"<b>")+pT("💻 Software & IT Solutions</b> — Yaan, Ganak, EstimatePro, smart boards, CCTV, UPS/solar","💻 सफ्टवेयर तथा IT समाधान</b> — यान, Ganak, EstimatePro, स्मार्ट बोर्ड, CCTV, UPS/सोलार","💻 Software tatha IT Samadhan — Yaan, Ganak, EstimatePro, smart board, CCTV, UPS/solar");return pT("Our services:","हाम्रा सेवाहरू:","Hamra sewaharu:")+"<br>"+list+"<br><br>"+pT("Type a service name to ask about it in detail.","कुनै सेवाको नाम लेखेर विस्तृत सोध्नुहोस्।","Kunai sewa ko naam lekhera bistrit sodhnuhos.")}
 /* ---------- priority answer chain (KB -> FAQ -> service -> topics) ---------- */
 function localAnswer(qRaw){var d=_D(),c=C(),q=norm(qRaw);PLG=plangOf(qRaw);
   if(!q)return null;
@@ -70,6 +70,8 @@ function localAnswer(qRaw){var d=_D(),c=C(),q=norm(qRaw);PLG=plangOf(qRaw);
   if(best&&bestS>=.45)return esc(best.a).replace(/\n/g,"<br>");
   // 1b) "what services do you offer?" / "sewa k k chha?" / "के के सेवा दिनुहुन्छ?" -> the services list (before FAQ word-matching, which picked unrelated answers)
   if(/(what|which|list|\bk\s*k\b|kun|kasto|के\s*के|कुन|कस्ता|सूची)/i.test(qRaw)&&/(services?|sewa|seva|sewaharu|सेवा|सर्भिस)/i.test(qRaw)&&!/(price|cost|rate|mulya|मूल्य|dar|दर|warranty|वारेन्टी)/i.test(qRaw))return svcListAnswer();
+  // 1c) "what is your main work?" -> the same list
+  if(/(मुख्य|mukhya|main)/i.test(qRaw)&&/(काम|kaam|\bkam\b|work)/i.test(qRaw))return svcListAnswer();
   // 2) FAQ scoring
   var fq=FQv(),fbest=null,fs=0;
   for(var j=0;j<fq.length;j++){var f=fq[j];var qq=(f.en_q||"")+" "+(f.ne_q||"");
@@ -118,9 +120,9 @@ function buildCtx(){try{
   if(c.em)L.push("Email: "+c.em);
   var kb=KB();
   if(kb.length)L.push("KNOWN ANSWERS (use these first, they are authoritative):\n"+kb.slice(0,40).map(function(x){return "Q: "+(x.q||"")+"\nA: "+String(x.a||"").slice(0,400)}).join("\n"));
-  L.push("Digital & IT Solutions (a separate division): own software/apps — Yaan (flagship: booking, ticketing and payment platform for Sumo/EV transport committees; 5 connected apps for customer, counter, sarathi/driver, owner and admin; GPS tracking, push notifications; https://yaan-customer.vercel.app), Ganak (36 calculators/tools PWA for Nepali users), ShuddhaType (Nepali keyboard Android app), PRERAK CRM (customer/estimate/quotation management), EstimatePro (estimating ERP for construction), Doctor Saap (health mobile app). IT services — smart boards and IT equipment (displays, projectors, computers, laptops, printers, scanners); digital classrooms, ICT labs, AV systems and office automation; CCTV, networking and biometric attendance; software, mobile app, web development, database and IT/AI consulting; UPS, inverters and solar power systems (supply and installation).");
   var sv=SVv();
-  if(sv.length)L.push("Services offered:\n"+sv.slice(0,16).map(function(s){return "- "+(s.nm||"")+(s.desc?": "+String(s.desc).slice(0,110):(s.ne?" ("+String(s.ne)+")":""))}).join("\n"));
+  if(sv.length)L.push("Main work (number 1) — construction & interior services:\n"+sv.slice(0,16).map(function(s){return "- "+(s.nm||"")+(s.desc?": "+String(s.desc).slice(0,110):(s.ne?" ("+String(s.ne)+")":""))}).join("\n"));
+  L.push("Second line of work (number 2) — Digital & IT Solutions: own software/apps — Yaan (flagship: booking, ticketing and payment platform for Sumo/EV transport committees; 5 connected apps for customer, counter, sarathi/driver, owner and admin; GPS tracking, push notifications; https://yaan-customer.vercel.app), Ganak (36 calculators/tools PWA for Nepali users), ShuddhaType (Nepali keyboard Android app), PRERAK CRM (customer/estimate/quotation management), EstimatePro (estimating ERP for construction), Doctor Saap (health mobile app). IT services — smart boards and IT equipment (displays, projectors, computers, laptops, printers, scanners); digital classrooms, ICT labs, AV systems and office automation; CCTV, networking and biometric attendance; software, mobile app, web development, database and IT/AI consulting; UPS, inverters and solar power systems (supply and installation).");
   var fq=FQv();
   if(fq.length)L.push("FAQs:\n"+fq.slice(0,8).map(function(f){return "Q: "+(f.en_q||f.ne_q||"")+"\nA: "+String(f.en_a||f.ne_a||"").slice(0,180)}).join("\n"));
   var pj=PJv();
