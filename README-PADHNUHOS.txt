@@ -5,7 +5,9 @@
   prkPriceFix ले त्यो पुरानो set मात्र नयाँमा फेर्छ; Admin → Pricing बाट
   पछि राखेको अर्को दर नै चल्छ।
 • "बोल्ने सूचना" card र Play Store link: होमपेजको एप सूची र IT page।
-• sw.js cache prerak-cache-v24।
+• मूल्य card का सबै बुँदा Admin → Pricing बाटै आउँछन्; HTML को छोटो सूची मिल्दैन
+  भने card फेरि बनाइन्छ (renderPricingSection)।
+• sw.js cache prerak-cache-v25।
 
 
 ── 🪔 नयाँ (2026-12-31): दशैं–तिहार अफर हटाइयो ──
