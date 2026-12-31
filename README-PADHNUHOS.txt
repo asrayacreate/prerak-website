@@ -286,6 +286,7 @@
    जो कोहीले copy गरेर कमजोर password अनुमान गर्न सक्थ्यो।
    अब हटाइयो: HTML मा छैन, Firestore मा लेखिँदैन/पढिँदैन, र admin
    ले अर्को पटक Save गर्दा Firestore बाट पनि मेटिन्छ।
+   (2026-12-31 देखि: Save नगरे पनि, admin ले login गर्नेबित्तिकै मेटिन्छ।)
 🔑 Login: यो device मा save भएको password, नत्र Firebase Auth
    (admin email + password) बाट जाँचिन्छ। Password बिर्से login
    box मा "Forgot password? Send reset email" थिच्नुहोस् — Firebase
