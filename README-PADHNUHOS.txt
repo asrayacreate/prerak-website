@@ -1,3 +1,13 @@
+── 🏠 नयाँ (2026-12-31): होमपेजको नयाँ एनिमेटेड रूप ──
+• सुरुमा जगदेखि आफैँ बन्ने घर; दशवटा काम घरको आ-आफ्नो ठाउँमा देखिन्छन्।
+  कोड: index.html को <section class="nk" id="home">, assets/nk.css, assets/nk.js।
+• nk.css वा nk.js फेर्दा index.html को ?v= पनि फेर्नुहोस्।
+• पुरानो रूप फर्काउन: branch backup/home-before-new-look-2026-12-31 को
+  index.html राख्नुहोस् र sw.js को cache नम्बर बढाउनुहोस्।
+• Admin को hero photo र माथिको सानो tag अब होमपेजको सुरुमा देखिँदैन।
+• sw.js cache prerak-cache-v29।
+
+
 ── 💰 नयाँ (2026-12-31): घर बनाउने नयाँ दर, बोल्ने सूचना card ──
 • प्रति sq ft सुरु दर: Standard 3,300, Premium 3,600, Luxury 3,900+ (card, FAQ,
   Google ले पढ्ने data र AI च्याट — सबैमा)। काटिएको पुरानो मूल्य हटाइयो।
