@@ -589,3 +589,8 @@ CNAME कहिल्यै नछुने!
   काटिने menu बटन (index.html को prkFix202612)
 · Sahayak को पुरानो रु.1,200/sq ft हटाइयो
 · EstimatePro मा "खोल्नुहोस्" लिङ्क थपियो, Ganak का टुल ३६ बाट ५७
+
+── ३१ डिसेम्बर २०२६: EstimatePro र प्रेरकको सम्बन्ध ──
+· होमपेज, सफ्टवेयर/IT पेज, llms.txt र structured data मा लेखियो:
+  EstimatePro प्रेरकले बनाएको हो, Asraya Create नामबाट प्रकाशित छ
+· sw cache v30
