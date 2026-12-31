@@ -1,11 +1,11 @@
 ── 💰 नयाँ (2026-12-31): घर बनाउने नयाँ दर, बोल्ने सूचना card ──
-• प्रति sq ft सुरु दर: Standard 3,000, Premium 3,500, Luxury 4,000+ (card, FAQ,
+• प्रति sq ft सुरु दर: Standard 3,500, Premium 4,000, Luxury 4,500+ (card, FAQ,
   Google ले पढ्ने data र AI च्याट — सबैमा)। काटिएको पुरानो मूल्य हटाइयो।
 • Admin को save data मा पुरानो दर (2,500/3,000/3,500) छ। site-core.js को
   prkPriceFix ले त्यो पुरानो set मात्र नयाँमा फेर्छ; Admin → Pricing बाट
   पछि राखेको अर्को दर नै चल्छ।
 • "बोल्ने सूचना" card र Play Store link: होमपेजको एप सूची र IT page।
-• sw.js cache prerak-cache-v22।
+• sw.js cache prerak-cache-v23।
 
 
 ── 🪔 नयाँ (2026-12-31): दशैं–तिहार अफर हटाइयो ──
