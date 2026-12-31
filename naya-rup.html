@@ -4773,15 +4773,15 @@ html body .sh .sey::after{display:none!important}
 /* price cards: one, two and three floors */
 html body #pricing .nk-ph{width:96px!important;height:84px!important;top:-46px!important;border-radius:0!important;box-shadow:none!important;font-size:0!important;background:var(--ph) 50% 100%/contain no-repeat!important}
 @media (max-width:900px){
-html body .nk#home{padding-top:112px!important}
+html body .nk#home{padding-top:62px!important}
 .nk-in{grid-template-columns:minmax(0,1fr);padding:0 16px}
 .nk-tx{display:contents}
 .nk-kick{order:1}#home h1{order:2}.nk-stage{order:3;justify-self:center;margin-top:-6px}.nk-tr{order:4;padding:12px 0}.nk-act{order:5}.nk-sub{order:6}
 html body #home h1{font-size:clamp(2.1rem,9.4vw,3.4rem)!important}
-.nk-land{bottom:auto;top:270px;height:300px}
+.nk-land{bottom:auto;top:210px;height:440px}
 .nk-act{display:grid;grid-template-columns:1fr 1fr;padding-top:16px}
-html body #home .nk-sub{margin:16px 0 22px!important}
-.nk::after{content:'';position:absolute;left:0;right:0;bottom:0;top:600px;background:var(--card);z-index:-3}
+html body #home .nk-sub{margin:0!important;padding:16px 0 26px!important}
+html body:not(.admin-mode) #home :is(.nk-act,.nk-sub){background:var(--card)!important;box-shadow:0 0 0 100vmax var(--card)!important;clip-path:inset(0 -100vmax)}
 .nk-chips{justify-content:flex-start}
 .nk-pin b{font-size:.92rem;min-height:36px;top:-18px;padding:5px 11px}
 }
