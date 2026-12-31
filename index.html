@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- LCP image (first hero slide): preload it first thing, at high priority -->
-<link rel="preload" as="image" href="img/5544329e456f.webp" type="image/webp" fetchpriority="high">
+
 <script>
 /* Festival notices (Vijaya Dashami / Deepawali / Chhath wishes, "office open through
    the festival season") are shown until the end of FEST_END (Nepal time), then disappear everywhere by
@@ -667,8 +667,8 @@ try{window.__PRK_IMG_GUARD2__=true}catch(e){}
   </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 <!-- Big CSS/JS blocks live in assets/ (cached by the browser and sw.js). After editing one, change its ?v= value so visitors get the new copy. -->
 <link rel="stylesheet" href="assets/site-1.css?v=ff1afc4482">
 
@@ -729,6 +729,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
 
 <link rel="stylesheet" href="assets/site-3.css?v=6b51289500">
 <!-- Page CSS moved up from the body so the first paint is already fully styled. Empty style placeholders stay at the old spots in the body so element indices (nth-child) are unchanged. -->
+<link rel="stylesheet" href="assets/nk.css?v=fa08f7d8f8">
 <link rel="stylesheet" href="assets/site-4.css?v=8981d1eaf5">
 </head>
 <body class="show-vc-on show-cal-on">
@@ -926,123 +927,71 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
 </nav>
 
 <!-- HERO -->
-<section class="hero" id="home">
-  <div class="hbg"></div>
-  <div class="hslides" id="hSlides"><div class="hsl active" style="background-image:url('img/5544329e456f.webp');animation:none"></div></div>
-  <!-- ═══ TEN TRADES, ONE TEAM — split-screen: construction site ➜ finished interior ═══ -->
-  <div class="prk-split" aria-hidden="true">
-    <div class="prk-split-l"></div>
-    <div class="prk-split-r"></div>
-    <div class="prk-split-seam"></div>
-    <span class="prk-split-tag prk-tag-l"><span class="en">Day 1 · On Site</span><span class="ne np">पहिलो दिन · निर्माणस्थल</span></span>
-    <span class="prk-split-tag prk-tag-r"><span class="en">Handover · Finished Interior</span><span class="ne np">हस्तान्तरण · तयार इन्टेरियर</span></span>
-  </div>
-  <div class="prk-scrim" aria-hidden="true"></div>
-  <div class="hgrain"></div>
-  <div class="h-in">
-    <div>
-      <div class="h-tag reveal" style="display:inline-flex;align-items:center;gap:8px;">
-        <span class="h-pulse" aria-hidden="true"></span>
-        <!-- Small elegant Nepal flag -->
-        <svg viewBox="0 0 246 300" width="14" height="17" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nepal flag" style="filter:drop-shadow(0 2px 5px rgba(0,0,0,.35));">
-  <!-- Blue outer border (the official double-pennant shape) -->
-  <path d="M0 0 L210 154 L114 154 L210 246 L0 246 Z" fill="#003893"/>
-  <!-- Red field inside blue border -->
-  <path d="M12 16 L196 152 L108 152 L196 234 L12 234 Z" fill="#DC143C"/>
-  <!-- TOP PENNANT: Moon symbol with rays -->
-  <g transform="translate(60,75)">
-    <!-- Moon outer (with 8 short rays around it, like real flag) -->
-    <g fill="white">
-      <!-- 8 small radial rays around moon -->
-      <path d="M30,-32 L33,-22 L27,-22 Z"/>
-      <path d="M48,-25 L43,-17 L39,-21 Z"/>
-      <path d="M58,-10 L48,-7 L48,-13 Z"/>
-      <path d="M58,15 L48,12 L48,18 Z"/>
-      <path d="M48,30 L43,22 L39,26 Z"/>
-      <path d="M30,37 L33,27 L27,27 Z"/>
-      <path d="M12,30 L17,22 L21,26 Z"/>
-      <path d="M2,15 L12,12 L12,18 Z"/>
-      <path d="M2,-10 L12,-7 L12,-13 Z"/>
-      <path d="M12,-25 L17,-17 L21,-21 Z"/>
-    </g>
-    <!-- Moon crescent: white disk with red disk overlay creating crescent -->
-    <circle cx="30" cy="3" r="22" fill="white"/>
-    <circle cx="38" cy="-5" r="18" fill="#DC143C"/>
-  </g>
-  <!-- BOTTOM PENNANT: Sun symbol with 12 rays -->
-  <g transform="translate(60,180)">
-    <!-- 12 sun rays -->
-    <g fill="white">
-      <path d="M30,-26 L33,-16 L27,-16 Z"/>
-      <path d="M30,32 L33,22 L27,22 Z"/>
-      <path d="M-2,3 L8,0 L8,6 Z"/>
-      <path d="M62,3 L52,0 L52,6 Z"/>
-      <path d="M8,-19 L15,-12 L11,-9 Z"/>
-      <path d="M52,25 L45,18 L49,15 Z"/>
-      <path d="M8,25 L15,18 L11,15 Z"/>
-      <path d="M52,-19 L45,-12 L49,-9 Z"/>
-      <path d="M19,-24 L23,-16 L17,-15 Z"/>
-      <path d="M41,-24 L37,-16 L43,-15 Z"/>
-      <path d="M19,30 L23,22 L17,21 Z"/>
-      <path d="M41,30 L37,22 L43,21 Z"/>
-    </g>
-    <!-- Sun disk -->
-    <circle cx="30" cy="3" r="16" fill="white"/>
-  </g>
+<section class="nk" id="home" aria-label="Prerak Multipurpose">
+  <svg class="nk-land" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true"><path class="h1" d="M0 210C130 120 250 90 390 150S640 60 800 100s230 70 350 10 200-50 290 10v300H0z"/><path class="h2" d="M0 290c160-70 300-60 460-20s280-70 460-70 330 10 520-20v240H0z"/><path class="h3" d="M0 352c240-34 480-10 720-14s480-26 720-6v88H0z"/></svg>
+  <div class="nk-in">
+    <div class="nk-tx">
+      <div class="nk-kick"><span class="en">Construction &amp; Interior Company in Hetauda</span><span class="ne np">हेटौंडामा निर्माण तथा इन्टेरियर कम्पनी</span></div>
+      <h1><span class="en">Ten Trades.<br><em>One Team.</em><br><span class="st">One Handover.</span></span><span class="ne np">दशवटा काम।<br><em>एउटै ठाम।</em><br><span class="st">एउटै जिम्मेवारी।</span></span></h1>
+      <p class="h-sub nk-sub"><span class="en">From bare site to finished interior — Construction, Interior Design, UPVC/Aluminum, Gypsum, Plumbing, Electrical, Painting, Solar Water Heaters, Renovation &amp; Material Supply, plus Software &amp; IT Solutions — delivered by one accountable team in Hetauda, Nepal.</span><span class="ne np">खाली जग्गादेखि तयार इन्टेरियरसम्म — निर्माण, इन्टेरियर डिजाइन, UPVC/Aluminum, जिप्सम, Plumbing, Electrical, Painting, सोलार वाटर हिटर, Renovation, सामग्री आपूर्ति, साथै सफ्टवेयर तथा IT समाधान — एउटै जिम्मेवार टिमबाट, हेटौंडा, नेपाल।</span></p>
+      <div class="nk-act">
+        <a href="#contact" class="nk-b nk-b1"><span class="en">Book a Free Site Visit</span><span class="ne np">नि:शुल्क साइट भिजिट बुक गर्नुस्</span></a>
+        <button type="button" onclick="openQuoteModal()" class="nk-b nk-b2" aria-haspopup="dialog"><span class="en">Get Free Quote</span><span class="ne np">नि:शुल्क Quote</span></button>
+        <a href="tel:+9779801069733" class="nk-b nk-b2"><span class="en">Call Now</span><span class="ne np">फोन गर्नुस्</span></a>
+        <a href="https://wa.me/9779801069733?text=Namaste!%20Prerak%20Multipurpose!" target="_blank" rel="noopener" class="nk-b nk-b3">WhatsApp</a>
+      </div>
+    </div>
+    <div class="nk-stage" id="nkStage">
+<svg class="nk-house" viewBox="0 0 640 500" role="img" aria-label="Drawing of a house being built, with each trade shown in its place">
+<defs>
+<pattern id="nkBr" width="24" height="12" patternUnits="userSpaceOnUse"><rect width="24" height="12" fill="#e9c9a8"/><path fill="#c2502f" d="M0 0h11v5H0zM12.500 0H24v5H12.500zM0 6.500h5v5H0zM6.500 6.500h11v5h-11zM19 6.500h5v5h-5z"/></pattern>
+<linearGradient id="nkGl" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bfe8ee"/><stop offset="1" stop-color="#4fa3bd"/></linearGradient>
+</defs>
+<g class="soil"><path fill="#a8492b" d="M0 430h640v70H0z"/><path fill="#8c3820" d="M0 462c90-10 170 8 300 0s230-10 340 2v36H0z"/></g>
+<g class="up" style="--d:.1s" fill="#9aa3ab"><path d="M113 428h10v32h14v14h-38v-14h14zM245 428h10v32h14v14h-38v-14h14zM395 428h10v32h14v14h-38v-14h14zM517 428h10v32h14v14h-38v-14h14z"/></g>
+<path class="up" style="--d:.5s" fill="#b9c0c6" d="M102 418h436v13H102z"/>
+<!-- rooms -->
+<g class="fd" style="--d:2.300s"><path fill="#f7d58e" d="M255 304h144v114H255z"/><path fill="#d3e6cf" d="M404 304h113v114H404z"/><path fill="#f3b797" d="M255 176h118v116H255z"/><path fill="#a9dbe2" d="M378 176h70v116h-70z"/><path fill="#f9e6b4" d="M453 176h64v116h-64z"/></g>
+<!-- structure -->
+<path class="up" style="--d:.8s" fill="#aab2b9" d="M112 304h12v114h-12zM244 304h12v114h-12zM398 304h7v114h-7zM516 304h12v114h-12z"/>
+<path class="lr" style="--d:1.100s" fill="#8d979f" d="M98 291h444v13H98z"/>
+<path class="up" style="--d:1.300s" fill="#aab2b9" d="M112 176h12v115h-12zM244 176h12v115h-12zM372 176h7v115h-7zM447 176h7v115h-7zM516 176h12v115h-12z"/>
+<path class="lr" style="--d:1.600s" fill="#8d979f" d="M90 163h460v13H90z"/>
+<!-- outer wall: brick, then paint -->
+<g class="br" style="--d:1.500s"><path fill="url(#nkBr)" d="M124 304h120v114H124zM124 176h120v115H124z"/></g>
+<path class="pt" style="--d:2.600s" fill="#fff6df" d="M124 176h120v115H124z"/><path class="pt" style="--d:2.800s" fill="#f2b632" d="M124 272h120v19H124z"/>
+<!-- roof -->
+<g class="up" style="--d:1.900s"><path fill="#fff6df" d="M96 146h448v17H96z"/><path fill="#e3d3ac" d="M96 158h448v5H96z"/><path fill="#fff6df" d="M438 100h84v46h-84z"/><path fill="#e3d3ac" d="M500 100h22v46h-22z"/><path fill="#8a5a33" d="M452 112h20v34h-20z"/><path fill="#8d979f" d="M430 92h100v9H430z"/></g>
+<g class="dn" style="--d:3s"><path fill="#1f2a37" d="M462 52h38v40h-38z"/><path fill="#33445a" d="M462 52h12v40h-12z"/><path fill="#1f2a37" d="M468 46h26v6h-26z"/><path stroke="#0f1722" stroke-width="2" d="M462 64h38M462 76h38"/></g>
+<g class="dn" style="--d:3.200s"><path fill="#5b646c" d="M196 143l70-34 4 3v31h-5v-27l-56 27z"/><path fill="#1d4f8f" d="M186 143l70-36 12 3-68 36z"/><path stroke="#8fc3ee" stroke-width="2.500" d="M197 140l66-33M206 142l4-2M192 141l68-35"/><path fill="#e8edf0" stroke="#aab2b9" d="M246 96h56a8 8 0 010 17h-56a8 8 0 010-17z"/></g>
+<!-- windows -->
+<g class="wn" style="--d:2.500s"><path fill="#fff" d="M154 196h64v62h-64z"/><path fill="url(#nkGl)" d="M159 201h25v52h-25zM188 201h25v52h-25z"/><path fill="#fff" opacity=".55" d="M162 230l18-26v12l-18 26zM191 230l18-26v12l-18 26z"/><path fill="#c9ced2" d="M150 258h72v5h-72z"/></g>
+<g class="wn" style="--d:2.700s"><path fill="#fff" d="M136 330h50v52h-50z"/><path fill="url(#nkGl)" d="M140 334h19v44h-19zM163 334h19v44h-19z"/><path fill="#c9ced2" d="M132 382h58v5h-58z"/><path fill="#6b3d20" d="M200 336h34v82h-34z"/><path fill="#8a5530" d="M204 340h26v34h-26zM204 379h26v35h-26z"/><circle cx="227" cy="378" r="2.500" fill="#f2b632"/></g>
+<!-- gypsum ceiling -->
+<g class="dn" style="--d:3s"><path fill="#fff" d="M256 304h142v7h-18l-6 6h-94l-6-6h-18z"/><path fill="#ffd76a" d="M280 314h94v3h-94z"/><path fill="#fff" d="M256 176h116v6H256z"/></g>
+<!-- pipes -->
+<path class="pp" pathLength="1" style="--d:3.200s" fill="none" stroke="#1f7fc4" stroke-width="4" stroke-linejoin="round" d="M462 86h-34v70h-14v80h14M414 236v84h34v38"/>
+<!-- bath -->
+<g class="fd" style="--d:3s"><path fill="#fff" d="M424 262h20v8h-20zM430 270h8v21h-8zM384 268h22v7h-3l-4 16h-12v-16h-3zM384 254h7v15h-7z"/><path fill="#7d8890" d="M426 252h4v10h-4zM392 196h16v3h-16z"/><path stroke="#fff" stroke-width="2" stroke-dasharray="4 5" d="M394 202v36M400 202v36M406 202v36"/></g>
+<!-- living, kitchen, bedroom, study -->
+<g class="fd" style="--d:3.300s"><path fill="#7a2d1c" d="M272 384h70v12h-70z"/><path fill="#c2502f" d="M266 390h82v20h-82zM262 382h10v28h-10zM342 382h10v28h-10z"/><path fill="#5a3a22" d="M268 410h5v8h-5zM341 410h5v8h-5z"/><path fill="#f2b632" d="M282 384h14v10h-14z"/><path fill="#1f2a37" d="M362 352h30v22h-30z"/><path fill="#8a5a33" d="M358 398h38v18h-38z"/>
+<path fill="#0f5f6b" d="M408 384h106v34H408z"/><path fill="#fff" d="M406 379h109v6H406z"/><path stroke="#0a434c" stroke-width="2" d="M434 386v32M461 386v32M488 386v32"/><path fill="#0f5f6b" d="M462 318h52v26h-52z"/><path stroke="#0a434c" stroke-width="2" d="M488 318v26"/><path fill="#7d8890" d="M446 366h3v13h-3zM446 364h12v3h-12z"/>
+<path fill="#8a5a33" d="M262 250h8v41h-8zM262 278h76v7h-76zM332 278h5v13h-5z"/><path fill="#fff" d="M270 266h68v13h-68z"/><path fill="#1a3a6e" d="M292 264h46v15h-46z"/><path fill="#6b3d20" d="M344 204h26v87h-26z"/><path stroke="#8a5530" stroke-width="2" d="M357 206v83"/>
+<path fill="#8a5a33" d="M458 260h52v5h-52zM462 265h4v26h-4zM502 265h4v26h-4z"/><path fill="#1f2a37" d="M474 242h24v15h-24zM484 257h4v3h-4z"/><path fill="#c2502f" d="M460 204h36v4h-36z"/><path fill="#1a3a6e" d="M463 192h5v12h-5zM475 194h5v10h-5z"/><path fill="#1f8a5b" d="M469 190h5v14h-5z"/></g>
+<!-- lights -->
+<g class="fd" style="--d:3.600s"><g class="glow"><circle cx="314" cy="216" r="34" fill="#fff3b8" opacity=".55"/><circle cx="318" cy="348" r="34" fill="#fff3b8" opacity=".6"/><circle cx="432" cy="334" r="22" fill="#fff3b8" opacity=".6"/></g><path stroke="#1f2a37" stroke-width="2" d="M314 182v22M318 317v18M432 304v18"/><path fill="#f2b632" d="M302 214l6-10h12l6 10zM306 345l6-10h12l6 10zM424 330l4-8h8l4 8z"/></g>
+<!-- painter on a hanging cradle -->
+<g class="fd" style="--d:2.400s"><g class="cradle"><path stroke="#5b646c" stroke-width="2" d="M106 150v134M146 150v134"/><path fill="#8a5a33" d="M102 282h48v6h-48z"/><path stroke="#5b646c" stroke-width="2" d="M104 266h44"/><path fill="#1a3a6e" d="M118 262h6v20h-6zM127 262h6v20h-6z"/><path fill="#1f8a5b" d="M117 240h17v24h-17z"/><circle cx="125.500" cy="233" r="6.500" fill="#b97a50"/><path fill="#f2b632" d="M117 232a8.500 8.500 0 0117 0h2v2h-21v-2z"/><g class="arm"><path stroke="#b97a50" stroke-width="5" stroke-linecap="round" d="M131 244l14-14"/><path stroke="#5b646c" stroke-width="2" d="M145 230v-12"/><path fill="#fff" stroke="#c9ced2" d="M138 210h14v8h-14z"/></g></g></g>
+<!-- renovation: old house, half renewed -->
+<g class="up" style="--d:2.100s"><path fill="#c58b57" d="M20 362h70v69H20z"/><path fill="#fff6df" d="M56 362h34v69H56z"/><path fill="#a56d3e" d="M24 370h10v5H24zM38 378h12v5H38zM24 398h9v5h-9zM36 412h12v5H36z"/><path fill="#6f4a38" d="M8 364l24-34h46l24 34z"/><path fill="#c2502f" d="M56 330h22l24 34H56z"/><path fill="#1f6fa8" d="M30 392h18v39H30z"/><path fill="#fff" d="M62 384h20v20H62z"/><path fill="url(#nkGl)" d="M65 387h14v14H65z"/><path stroke="#8a5a33" stroke-width="3" fill="none" d="M52 430V340M98 430v-90M46 404h58M46 374h58M52 430l46-26"/></g>
+<!-- materials -->
+<g class="up" style="--d:.300s"><path fill="#e7bf73" d="M552 431c10-22 22-30 32-30s16 14 26 30z"/><path fill="url(#nkBr)" d="M588 395h48v36h-48z"/><path fill="#c9ced2" d="M544 419h26v12h-26zM548 407h24v12h-24z"/><path fill="#1a3a6e" d="M552 423h10v4h-10zM555 411h10v4h-10z"/></g>
 </svg>
-        <span class="en">🏗️ Construction · Interior · UPVC · Solar Heater · Software &amp; IT — All in One</span>
-        <span class="ne np">🏗️ निर्माण · इन्टेरियर · UPVC · सोलार हिटर · सफ्टवेयर र IT — सबै एकै ठाउँमा</span>
-      </div>
-      <h1 class="reveal" data-d="1" style="font-size:clamp(2rem,5.5vw,4.5rem);line-height:1.1;">
-        <span class="en">Ten Trades.<br><em>One Team.</em><br><span class="st">One Handover.</span></span>
-        <span class="ne np" style="font-family:'Noto Sans Devanagari',var(--fd);">दशवटा काम।<br><em>एउटै ठाम।</em><br><span class="st">एउटै जिम्मेवारी।</span></span>
-      </h1>
-      <!-- Local-search keyword line (visible, both languages) -->
-      <p class="h-kw reveal" data-d="1"><span class="en">Construction &amp; Interior Company in Hetauda</span><span class="ne np">हेटौंडामा निर्माण तथा इन्टेरियर कम्पनी</span></p>
-      <p class="h-sub reveal" data-d="2">
-        <span class="en">From bare site to finished interior — Construction, Interior Design, UPVC/Aluminum, Gypsum, Plumbing, Electrical, Painting, Solar Water Heaters, Renovation &amp; Material Supply, plus Software &amp; IT Solutions — delivered by one accountable team in Hetauda, Nepal.</span>
-        <span class="ne np">खाली जग्गादेखि तयार इन्टेरियरसम्म — निर्माण, इन्टेरियर डिजाइन, UPVC/Aluminum, जिप्सम, Plumbing, Electrical, Painting, सोलार वाटर हिटर, Renovation, सामग्री आपूर्ति, साथै सफ्टवेयर तथा IT समाधान — एउटै जिम्मेवार टिमबाट, हेटौंडा, नेपाल।</span>
-      </p>
-      <div class="h-acts reveal" data-d="3">
-        <a href="#contact" class="btn btn-g">🏗️ <span class="en">Book a Free Site Visit</span><span class="ne np">नि:शुल्क साइट भिजिट बुक गर्नुस्</span></a>
-        <button onclick="openQuoteModal()" class="btn btn-gh" aria-haspopup="dialog" style="cursor:pointer;font-family:inherit;">💎 <span class="en">Get Free Quote</span><span class="ne np">नि:शुल्क Quote</span></button>
-        <a href="tel:+9779801069733" class="btn btn-gh">📞 <span class="en">Call Now</span><span class="ne np">फोन</span></a>
-        <a href="https://wa.me/9779801069733?text=Namaste!%20Prerak%20Multipurpose!" target="_blank" rel="noopener" class="btn btn-w">💬 WhatsApp</a>
-      </div>
-      <div class="h-badges reveal" data-d="4" style="display:flex;flex-wrap:wrap;gap:9px;margin-top:20px;">
-        <span class="h-pillar"><span aria-hidden="true">🏢</span> <span class="en">Licensed &amp; Registered Company</span><span class="ne np">दर्ता तथा लाइसेन्स प्राप्त कम्पनी</span></span>
-        <span class="h-pillar"><span aria-hidden="true">👷</span> <span class="en">Engineer Supervision on Every Site</span><span class="ne np">हरेक साइटमा इन्जिनियर सुपरिवेक्षण</span></span>
-        <span class="h-pillar"><span aria-hidden="true">⏱️</span> <span class="en">On-Time Handover</span><span class="ne np">समयमै हस्तान्तरण</span></span>
-        <span class="h-pillar"><span aria-hidden="true">🛡️</span> <span class="en">2–5 Year Written Warranty</span><span class="ne np">२–५ वर्षको लिखित वारेन्टी</span></span>
-      </div>
-      <div class="hsts reveal" data-d="5" style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;max-width:560px;">
-        <div class="hst"><div class="n" data-count="500">500+</div><div class="l en">Projects Done</div><div class="l ne np">परियोजना सम्पन्न</div></div>
-        <div class="hst"><div class="n" data-count="13">13+</div><div class="l en">Years Experience</div><div class="l ne np">वर्षको अनुभव</div></div>
-        <div class="hst"><div class="n" data-count="10">10</div><div class="l en">Services Under One Roof</div><div class="l ne np">सेवा एउटै छानामुनि</div></div>
-        <div class="hst"><div class="n" style="font-size:1.1rem;">Nepal-wide</div><div class="l en">Service Available</div><div class="l ne np">सेवा उपलब्ध</div></div>
-      </div>
+<a class="nk-pin on l" href="/building-construction-hetauda/" style="left:83.8%;top:59.6%"><i aria-hidden="true"></i><b><span class="en">Building Construction</span><span class="ne np">भवन निर्माण</span></b></a><a class="nk-pin" href="/interior-design-hetauda/" style="left:47.8%;top:79.6%"><i aria-hidden="true"></i><b><span class="en">Interior Design</span><span class="ne np">इन्टेरियर डिजाइन</span></b></a><a class="nk-pin" href="/upvc-windows-hetauda/" style="left:29.1%;top:45.2%"><i aria-hidden="true"></i><b><span class="en">UPVC &amp; Aluminum</span><span class="ne np">UPVC र एल्युमिनियम</span></b></a><a class="nk-pin" href="/gypsum-ceiling-hetauda/" style="left:46.9%;top:62.4%"><i aria-hidden="true"></i><b><span class="en">Gypsum Ceiling</span><span class="ne np">जिप्सम सिलिङ</span></b></a><a class="nk-pin" href="/plumbing-hetauda/" style="left:64.7%;top:42.8%"><i aria-hidden="true"></i><b><span class="en">Plumbing</span><span class="ne np">प्लम्बिङ</span></b></a><a class="nk-pin" href="/electrical-hetauda/" style="left:49.1%;top:42.0%"><i aria-hidden="true"></i><b><span class="en">Electrical</span><span class="ne np">इलेक्ट्रिकल</span></b></a><a class="nk-pin" href="#services" style="left:22.8%;top:43.2%"><i aria-hidden="true"></i><b><span class="en">Painting</span><span class="ne np">पेन्टिङ</span></b></a><a class="nk-pin" href="/solar-water-heater-hetauda/" style="left:37.5%;top:24.4%"><i aria-hidden="true"></i><b><span class="en">Solar Water Heater</span><span class="ne np">सोलार वाटर हिटर</span></b></a><a class="nk-pin" href="#services" style="left:11.2%;top:76.0%"><i aria-hidden="true"></i><b><span class="en">Renovation</span><span class="ne np">पुनर्निर्माण</span></b></a><a class="nk-pin l" href="#services" style="left:94.1%;top:81.6%"><i aria-hidden="true"></i><b><span class="en">Material Supply</span><span class="ne np">सामग्री आपूर्ति</span></b></a>
     </div>
-    <!-- (Hero corner flag removed — flag now beside company name in navbar) -->
-
-    <div class="hcard reveal" data-d="2">
-      <div class="hc-b"><span class="en">✦ Live Service</span><span class="ne np">✦ सक्रिय सेवा</span></div>
-      <!-- Rotating service thumbnail image -->
-      <div class="hc-thumb-wrap" role="img" aria-label="Featured service preview">
-        <div class="hc-thumb" id="hcThumb" style="background-image:url('img/bfa4f2c00972.webp');"></div>
-        <div class="hc-thumb-overlay" aria-hidden="true"></div>
-        <div class="hc-thumb-badge" id="hcIcoBadge" aria-hidden="true">🏗️</div>
-      </div>
-      <div class="hc-svc"><span id="hcIco" aria-hidden="true">🏗️</span> <span id="hcNm">Construction Works</span></div>
-      <div class="hc-d" id="hcDesc">Complete construction — RCC, masonry &amp; premium finishing.</div>
-      <div class="hc-feats">
-        <div class="hc-f"><span class="en">Licensed Engineers &amp; Architects</span><span class="ne np">लाइसेन्स प्राप्त इन्जिनियर</span></div>
-        <div class="hc-f"><span class="en">2–5 Year Written Warranty</span><span class="ne np">२–५ वर्षको लिखित वारेन्टी</span></div>
-        <div class="hc-f"><span class="en">On-Time Handover</span><span class="ne np">समयमै हस्तान्तरण</span></div>
-      </div>
-      <a href="#services" class="hc-cta"><span class="en">View All Services →</span><span class="ne np">सबै सेवाहरू →</span></a>
+    <div class="nk-tr"><div class="nk-chips" role="group" aria-label="Ten trades"><button type="button" aria-pressed="true"><span class="en">Building Construction</span><span class="ne np">भवन निर्माण</span></button><button type="button" aria-pressed="false"><span class="en">Interior Design</span><span class="ne np">इन्टेरियर डिजाइन</span></button><button type="button" aria-pressed="false"><span class="en">UPVC &amp; Aluminum</span><span class="ne np">UPVC र एल्युमिनियम</span></button><button type="button" aria-pressed="false"><span class="en">Gypsum Ceiling</span><span class="ne np">जिप्सम सिलिङ</span></button><button type="button" aria-pressed="false"><span class="en">Plumbing</span><span class="ne np">प्लम्बिङ</span></button><button type="button" aria-pressed="false"><span class="en">Electrical</span><span class="ne np">इलेक्ट्रिकल</span></button><button type="button" aria-pressed="false"><span class="en">Painting</span><span class="ne np">पेन्टिङ</span></button><button type="button" aria-pressed="false"><span class="en">Solar Water Heater</span><span class="ne np">सोलार वाटर हिटर</span></button><button type="button" aria-pressed="false"><span class="en">Renovation</span><span class="ne np">पुनर्निर्माण</span></button><button type="button" aria-pressed="false"><span class="en">Material Supply</span><span class="ne np">सामग्री आपूर्ति</span></button></div>
     </div>
   </div>
-  <div class="hdots" id="hDots"><div class="hdot active"></div><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div><div class="hdot"></div></div>
 </section>
 
 <!-- ═══ SERVICES — owner's order (2026-12-29): 1. Construction & Interior, 2. Software & IT, here and in every list.
@@ -4747,5 +4696,7 @@ body:has(#faq-section[style*="display: none"],#faq-section[style*="display:none"
     return orig.apply(this,arguments)};
 })();
 </script>
+<link rel="stylesheet" href="assets/nk.css?v=fa08f7d8f8">
+<script src="assets/nk.js?v=3730326718"></script>
 </body>
 </html>
