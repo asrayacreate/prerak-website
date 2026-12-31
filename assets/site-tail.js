@@ -14,7 +14,7 @@
     var now=t<=d("2026-10-25")?"dashain":t<=d("2026-11-11")?"tihar":"chhath";
     return G[which==="all"?"all":now]};
 })();
-/* Festive top ticker: the two festive offers, the season's greeting, then EVERY notice from the lower
+/* Festive top ticker: the free site visit, the season's greeting, then EVERY notice from the lower
    "Live Notice Board" (admin notices or the defaults), the calendar strip and the admin ticker,
    without repeats. Used by updateNoticeBar() while the festive theme is on. */
 window.prkFestiveTicker=function(){
@@ -34,7 +34,6 @@ window.prkFestiveTicker=function(){
     if(!hl){var e2=en.replace(/^[^A-Za-zऀ-ॿ]+/,""),n2=ne.replace(/^[^A-Za-zऀ-ॿ]+/,"");if(COVERED.test(e2)||COVERED.test(n2))return}
     var k1=key(en),k2=key(ne);if(seen[k1]||seen[k2])return;seen[k1]=seen[k2]=1;
     out.push({ico:ico||"📢",msg:esc(en),ne:esc(ne),hl:hl||0})}
-  add("🪔","दशैं-तिहार विशेष अफर: सम्पूर्ण निर्माण तथा इन्टेरियर सेवामा १०% सम्म छुट! · Dashain–Tihar Special: up to 10% OFF","दशैं-तिहार विशेष अफर: सम्पूर्ण निर्माण तथा इन्टेरियर सेवामा १०% सम्म छुट!",1);
   add("🏠","नि:शुल्क साइट भिजिट · Free Site Visit — Call/WhatsApp 980-1069733","नि:शुल्क साइट भिजिट — फोन/WhatsApp ९८०-१०६९७३३",2);
   try{var g=window.prkFestGreet&&prkFestGreet();if(g)add(g.ico,g.t+" — प्रेरक परिवार",g.t+" — प्रेरक परिवार",3)}catch(e){}
   var live=function(n){return n&&n.on!==false&&(!window.prkNoticeLive||prkNoticeLive(n))};
@@ -42,14 +41,12 @@ window.prkFestiveTicker=function(){
     /* the lower board shows the admin's live notices, or its default notices when there are none */
     var notices=(typeof D!=="undefined"&&D&&Array.isArray(D.notices)?D.notices:[]).filter(live);
     (notices.length?notices:[
-      {ico:"🪔",msg:"Dashain–Tihar Special — up to 10% off on all Construction & Interior services",ne:"दशैं–तिहार विशेष — सबै निर्माण तथा इन्टेरियर सेवामा १०% सम्म छुट"},
       {ico:"✨",msg:"Warm wishes for Vijaya Dashami, Deepawali & Chhath — from the Prerak family",ne:"विजया दशमी, शुभ दीपावली र छठ पर्वको हार्दिक मंगलमय शुभकामना — प्रेरक परिवार"},
       {ico:"🏢",msg:"Office open through the festival season — reach us on WhatsApp anytime",ne:"चाडपर्वमा पनि अफिस खुल्ला — WhatsApp मा सम्पर्क गर्न सकिन्छ"},
       {ico:"📞",msg:"Free site visit & consultation — Call/WhatsApp: 980-1069733",ne:"निःशुल्क साइट भिजिट र परामर्श — Call/WhatsApp: ९८०-१०६९७३३"}
     ]).forEach(function(n){add(n.ico,n.en||n.msg,n.ne||n.msg)});
     /* …and the calendar strip under it */
-    [{ico:"🪔",msg:"Dashain–Tihar Special: up to 10% off",ne:"दशैं–तिहार विशेष: १०% सम्म छुट"},
-     {ico:"🏠",msg:"Free site visit available",ne:"नि:शुल्क साइट भिजिट"},
+    [{ico:"🏠",msg:"Free site visit available",ne:"नि:शुल्क साइट भिजिट"},
      {ico:"☀️",msg:"Solar water heater & geyser fitting",ne:"सोलार वाटर हिटर र गिजर जडान"}].forEach(function(n){add(n.ico,n.msg,n.ne)});
   }catch(e){}
   try{(typeof D!=="undefined"&&D&&Array.isArray(D.ticker)?D.ticker:[]).filter(live).forEach(function(n){add(n.ico,n.msg,n.ne||n.msg)})}catch(e){}
