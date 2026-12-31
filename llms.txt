@@ -33,3 +33,13 @@
 - [Electrical Work & House Wiring in Hetauda](https://prerakmultipurpose.com/electrical-hetauda/)
 - [Solar Water Heater & Solar Systems in Hetauda](https://prerakmultipurpose.com/solar-water-heater-hetauda/)
 - [Privacy policy](https://prerakmultipurpose.com/privacy-policy.html)
+
+## Our own software
+
+Construction and interior work is our main business. We also make our own apps, all made by Prerak Multipurpose Pvt. Ltd.:
+
+- [EstimatePro](https://estimateproerp.com/): estimating ERP for the construction sector. Published under our software name, Asraya Create. Official website: https://estimateproerp.com/
+- [Ganak](https://asrayacreate.github.io/ganak/): 57 calculators and tools for Nepali users
+- [Yaan](https://yaan-customer.vercel.app): booking platform for Sumo/EV transport committees
+
+Asraya Create is the name Prerak Multipurpose Pvt. Ltd. publishes EstimatePro under. Its company website is https://prerakmultipurpose.com/
