@@ -930,7 +930,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
   <svg class="nk-land" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true"><path class="h1" d="M0 210C130 120 250 90 390 150S640 60 800 100s230 70 350 10 200-50 290 10v300H0z"/><path class="h2" d="M0 290c160-70 300-60 460-20s280-70 460-70 330 10 520-20v240H0z"/><path class="h3" d="M0 352c240-34 480-10 720-14s480-26 720-6v88H0z"/></svg>
   <div class="nk-in">
     <div class="nk-tx">
-      <div class="h-tag nk-kick"><span class="en">Construction &amp; Interior Company in Hetauda</span><span class="ne np">हेटौंडामा निर्माण तथा इन्टेरियर कम्पनी</span></div>
+      <div class="nk-kick"><span class="en">Construction &amp; Interior Company in Hetauda</span><span class="ne np">हेटौंडामा निर्माण तथा इन्टेरियर कम्पनी</span></div>
       <h1><span class="en">Ten Trades.<br><em>One Team.</em><br><span class="st">One Handover.</span></span><span class="ne np">दशवटा काम।<br><em>एउटै ठाम।</em><br><span class="st">एउटै जिम्मेवारी।</span></span></h1>
       <p class="h-sub nk-sub"><span class="en">From bare site to finished interior — Construction, Interior Design, UPVC/Aluminum, Gypsum, Plumbing, Electrical, Painting, Solar Water Heaters, Renovation &amp; Material Supply, plus Software &amp; IT Solutions — delivered by one accountable team in Hetauda, Nepal.</span><span class="ne np">खाली जग्गादेखि तयार इन्टेरियरसम्म — निर्माण, इन्टेरियर डिजाइन, UPVC/Aluminum, जिप्सम, Plumbing, Electrical, Painting, सोलार वाटर हिटर, Renovation, सामग्री आपूर्ति, साथै सफ्टवेयर तथा IT समाधान — एउटै जिम्मेवार टिमबाट, हेटौंडा, नेपाल।</span></p>
       <div class="nk-act">
@@ -4697,13 +4697,14 @@ body:has(#faq-section[style*="display: none"],#faq-section[style*="display:none"
 </script>
 <style>/* Home page look, 2026-12-31: a house that builds itself, one part for each trade. Motion is transform/opacity/clip only. */
 :root,[data-t]{--fd:'Anek Devanagari','Noto Sans Devanagari','Plus Jakarta Sans',sans-serif!important}
-.nk{--ink:#0f2347;--sky1:#5fbfd6;--sky2:#d9f0df;--h1:#a5d9c4;--h2:#5fb083;--h3:#2f8059;--soil:#a8492b;--card:#fff;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(var(--sky1),var(--sky2) 72%);color:var(--ink);padding:128px 0 0}
+.nk{--ink:#0f2347;--sky1:#5fbfd6;--sky2:#d9f0df;--h1:#a5d9c4;--h2:#5fb083;--h3:#2f8059;--soil:#a8492b;--card:#fff;position:relative;isolation:isolate;overflow:hidden;color:var(--ink)}
+html body .nk#home{background:linear-gradient(var(--sky1),var(--sky2) 72%)!important;padding:128px 0 0!important;margin:0!important}
 html[data-t="dark"] .nk{--ink:#fff3d6;--sky1:#0f1f42;--sky2:#5a4a6b;--h1:#3b4468;--h2:#27405a;--h3:#1b3a40;--card:#1b2b4d}
 html[data-t="saffron"] .nk{--sky1:#f7a64a;--sky2:#ffe7b5;--h1:#e9b676;--h2:#8fae6a;--h3:#3d7d55}
-.nk-land{position:absolute;left:0;bottom:0;width:100%;height:46%;z-index:-1;border-bottom:74px solid var(--soil)}
+.nk-land{position:absolute;left:0;bottom:0;width:100%;height:52%;z-index:-2}
 .nk-land .h1{fill:var(--h1)}.nk-land .h2{fill:var(--h2)}.nk-land .h3{fill:var(--h3)}
 .nk-in{max-width:1320px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);column-gap:36px;align-items:end}
-.nk-tx{align-self:center;padding-bottom:28px}
+.nk-tx{align-self:center;padding-bottom:104px}
 html body:not(.admin-mode) #home :is(h1,h1 *,.nk-kick,.nk-kick *,.nk-sub,.nk-sub *){color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;text-shadow:none!important;background:none!important;-webkit-text-stroke:0!important;opacity:1!important}
 html body #home .nk-kick{display:block!important;margin:0 0 8px!important;padding:0!important;border:0!important;box-shadow:none!important;font:700 1.05rem/1.4 var(--fb)!important;letter-spacing:0!important;text-transform:none!important;backdrop-filter:none!important}
 html body #home h1{font-family:var(--fd)!important;font-weight:800!important;font-size:clamp(2.3rem,4.5vw,3.9rem)!important;line-height:1.08!important;letter-spacing:-.01em!important;margin:0!important;max-width:none!important}
@@ -4711,15 +4712,16 @@ html body #home h1 :is(em,.st){font-style:normal!important;font-family:inherit!i
 html body #home .nk-sub{font:500 1.02rem/1.65 var(--fb)!important;max-width:56ch!important;margin:16px 0 22px!important}
 html body #home .np{font-family:'Noto Sans Devanagari',var(--fb)}html body #home h1 .np{font-family:var(--fd)}
 .nk-act{display:flex;flex-wrap:wrap;gap:10px}
-html body #home .nk-b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 20px;border-radius:8px;border:2px solid #0f2347;font:700 1rem/1.25 var(--fb);text-decoration:none;text-align:center;cursor:pointer;transition:transform .15s}
+html body #home .nk-b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 17px;border-radius:8px;border:2px solid #0f2347;font:700 1rem/1.25 var(--fb);text-decoration:none;text-align:center;cursor:pointer;transition:transform .15s}
 html body #home .nk-b:hover{transform:translateY(-2px)}html body #home .nk-b:focus-visible,.nk-chips button:focus-visible,.nk-pin:focus-visible{outline:3px solid #f2b632;outline-offset:3px}
 html body:not(.admin-mode) #home :is(.nk-b1,.nk-b1 *){background:#0f2347;color:#fff!important;-webkit-text-fill-color:#fff!important}
 html body:not(.admin-mode) #home :is(.nk-b2,.nk-b2 *){background:#fff;color:#0f2347!important;-webkit-text-fill-color:#0f2347!important}
 html body:not(.admin-mode) #home :is(.nk-b3,.nk-b3 *){background:#0d7a43;border-color:#0d7a43;color:#fff!important;-webkit-text-fill-color:#fff!important}
 .nk-stage{position:relative;width:100%;max-width:700px;justify-self:end;margin-bottom:-1px}
 .nk-house{display:block;width:100%;height:auto;overflow:visible}
-.nk-house .soil{opacity:0}
-.nk-tr{grid-column:1/-1;position:relative;margin:0 -28px;padding:14px 28px 18px;background:#8c3820}
+.nk-house .soil{display:none}
+.nk-stage::before{content:"";position:absolute;left:-100vw;right:-100vw;bottom:0;height:14%;background:var(--soil);z-index:-1}
+.nk-tr{grid-column:1/-1;position:relative;padding:14px 0 18px;background:#8c3820;box-shadow:0 0 0 100vmax #8c3820;clip-path:inset(0 -100vmax)}
 .nk-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;justify-content:safe center}
 .nk-chips::-webkit-scrollbar{display:none}
 html body .nk-chips button{flex:none;min-height:44px;padding:8px 14px;border-radius:6px;border:0;background:#c2502f;font:700 .92rem/1.2 var(--fb);cursor:pointer}
@@ -4773,15 +4775,15 @@ html body .sh .sey::after{display:none!important}
 /* price cards: one, two and three floors */
 html body #pricing .nk-ph{width:96px!important;height:84px!important;top:-46px!important;border-radius:0!important;box-shadow:none!important;font-size:0!important;background:var(--ph) 50% 100%/contain no-repeat!important}
 @media (max-width:900px){
-.nk{padding-top:112px}
+html body .nk#home{padding-top:112px!important}
 .nk-in{grid-template-columns:minmax(0,1fr);padding:0 16px}
 .nk-tx{display:contents}
-.nk-kick{order:1}#home h1{order:2}.nk-stage{order:3;justify-self:center;margin-top:-6px}.nk-tr{order:4;margin:0 -16px;padding:12px 16px}.nk-act{order:5}.nk-sub{order:6}
+.nk-kick{order:1}#home h1{order:2}.nk-stage{order:3;justify-self:center;margin-top:-6px}.nk-tr{order:4;padding:12px 0}.nk-act{order:5}.nk-sub{order:6}
 html body #home h1{font-size:clamp(2.1rem,9.4vw,3.4rem)!important}
-.nk-land{height:auto;bottom:auto;top:240px;height:300px;border-bottom:0}
+.nk-land{bottom:auto;top:270px;height:300px}
 .nk-act{display:grid;grid-template-columns:1fr 1fr;padding-top:16px}
 html body #home .nk-sub{margin:16px 0 22px!important}
-.nk::after{content:'';position:absolute;left:0;right:0;bottom:0;top:560px;background:var(--card);z-index:-1}
+.nk::after{content:'';position:absolute;left:0;right:0;bottom:0;top:600px;background:var(--card);z-index:-3}
 .nk-chips{justify-content:flex-start}
 .nk-pin b{font-size:.92rem;min-height:36px;top:-18px;padding:5px 11px}
 }
