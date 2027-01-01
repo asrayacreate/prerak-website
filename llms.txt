@@ -38,7 +38,7 @@
 
 Construction and interior work is our main business. We also make our own apps, all made by Prerak Multipurpose Pvt. Ltd.:
 
-- [EstimatePro](https://estimateproerp.com/): estimating ERP for the construction sector. Published under our software name, Asraya Create. Official website: https://estimateproerp.com/
+- [EstimatePro (Estimate Pro Nepal, इस्टिमेट प्रो)](https://estimateproerp.com/): estimating ERP for the construction sector. Published under our software name, Asraya Create. Official website: https://estimateproerp.com/
 - [Ganak](https://asrayacreate.github.io/ganak/): 57 calculators and tools for Nepali users
 - [Yaan](https://yaan-customer.vercel.app): booking platform for Sumo/EV transport committees
 
