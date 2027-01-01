@@ -1,21 +1,23 @@
-/* थप विवरण v4: दायाँबाट निस्कन्छ, बढीमा आधा स्क्रिन, ५ सेकेन्डभित्र आफैँ जान्छ (assets/thap.js) */
+/* थप विवरण v5: फ्रोस्टेड सिसा; दायाँबाट निस्कन्छ, बढीमा आधा स्क्रिन, ५ सेकेन्डभित्र आफैँ जान्छ (assets/thap.js) */
 html #prkITPanel{position:fixed;inset:auto 0 auto auto;top:50%;right:0;transform:translateY(-50%);z-index:2147482950;width:min(50vw,290px);max-height:100vh;display:block;box-sizing:border-box;border:0;border-radius:0;box-shadow:none;background:none;overflow:hidden;opacity:1;visibility:hidden;pointer-events:none;transition:visibility 0s linear .5s}
 html #prkITPanel.open{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(-50%);transition:visibility 0s}
-#prkITPanel .pibox{position:relative;box-sizing:border-box;padding:46px 14px 46px 30px;color:#fff;transform:translateX(102%);transition:transform .5s cubic-bezier(.6,0,.8,.3)}
+#prkITPanel .pibox{position:relative;box-sizing:border-box;margin:12px 0 18px 10px;padding:18px 14px 18px 20px;color:#0d1f40;overflow:hidden;border:1px solid rgba(255,255,255,.85);border-right:0;border-radius:22px 0 0 22px;background:linear-gradient(145deg,rgba(255,255,255,.74),rgba(255,255,255,.52) 55%,rgba(255,255,255,.66));-webkit-backdrop-filter:blur(16px) saturate(1.7)!important;backdrop-filter:blur(16px) saturate(1.7)!important;box-shadow:inset 1px 1px 0 rgba(255,255,255,.9),inset 0 -18px 30px rgba(255,255,255,.18),0 5px 14px rgba(13,31,64,.2);transform:translateX(102%);transition:transform .5s cubic-bezier(.6,0,.8,.3)}
 #prkITPanel.open .pibox{transform:none;transition:transform .55s cubic-bezier(.16,.9,.3,1)}
-/* अक्षरको पछाडि मात्र, किनारा नदेखिने गरी हल्का अँध्यारो र धमिलो */
-#prkITPanel .pibox::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(270deg,rgba(6,14,30,.8) 0,rgba(6,14,30,.76) 80%,rgba(6,14,30,.5) 100%);-webkit-backdrop-filter:blur(7px)!important;backdrop-filter:blur(7px)!important;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 40px,#000 calc(100% - 40px),transparent 100%),linear-gradient(270deg,#000 calc(100% - 34px),rgba(0,0,0,.55) calc(100% - 20px),transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(180deg,transparent 0,#000 40px,#000 calc(100% - 40px),transparent 100%),linear-gradient(270deg,#000 calc(100% - 34px),rgba(0,0,0,.55) calc(100% - 20px),transparent 100%);mask-composite:intersect}
-html #prkITPanel .pix{position:absolute;top:22px;right:2px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;font-size:16px;line-height:1;cursor:pointer}
-#prkITPanel .pix:focus-visible,#prkITPanel a:focus-visible{outline:2px solid #f7d27c;outline-offset:2px}
+/* सिसामाथि एकपटक बग्ने उज्यालो */
+#prkITPanel .pibox::after{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:45%;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.6),rgba(255,255,255,0));transform:translateX(-160%) rotate(14deg)}
+#prkITPanel.open .pibox::after{transform:translateX(330%) rotate(14deg);transition:transform 1.1s ease .45s}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){#prkITPanel .pibox{background:rgba(250,252,255,.95)}}
+html #prkITPanel .pix{position:absolute;top:6px;right:2px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;font-size:16px;line-height:1;cursor:pointer}
+#prkITPanel .pix:focus-visible,#prkITPanel a:focus-visible{outline:2px solid #0d1f40;outline-offset:2px}
 html #prkITPanel .pib{display:flex;flex-direction:column;gap:11px;padding:0}
-html #prkITPanel .pirow{display:block;padding:0;border:0;font-size:1rem;font-weight:700;line-height:1.45;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+html #prkITPanel .pirow{display:block;padding:0;border:0;font-size:1rem;font-weight:700;line-height:1.45;text-shadow:0 0 6px rgba(255,255,255,.55)}
 html #prkITPanel .pirow:first-child{padding-right:24px;font-size:1.14rem;font-weight:800;line-height:1.35}
 html #prkITPanel .pirow a{text-decoration:none;font-weight:inherit}
 html #prkITPanel .piacts{display:flex;gap:8px;padding:0;margin-top:16px}
 html #prkITPanel .piacts a{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 4px;border-radius:999px;font-size:.84rem;font-weight:800;text-align:center;text-decoration:none;white-space:nowrap}
 /* साइटको theme ले span र b लाई !important रङ दिन्छ, त्यसैले यहाँ पनि */
-html #prkITPanel#prkITPanel :is(.pirow,.pirow span,.pirow a,.pix){color:#fff!important;-webkit-text-fill-color:currentColor!important}
-html #prkITPanel#prkITPanel :is(.pirow:first-child,.pirow:first-child span){color:#f7d27c!important}
+html #prkITPanel#prkITPanel :is(.pirow,.pirow span,.pirow a,.pix){color:#0d1f40!important;-webkit-text-fill-color:currentColor!important}
+html #prkITPanel#prkITPanel :is(.pirow:first-child,.pirow:first-child span){color:#744800!important}
 html #prkITPanel#prkITPanel :is(.pi-call,.pi-call span){color:#101623!important;-webkit-text-fill-color:currentColor!important}
 html #prkITPanel#prkITPanel :is(.pi-wa,.pi-wa span){color:#fff!important;-webkit-text-fill-color:currentColor!important}
 #prkITPanel .pirow,#prkITPanel .piacts{opacity:0;transform:translateX(26px);transition:opacity .2s ease,transform .2s ease}
@@ -24,7 +26,7 @@ html #prkITPanel#prkITPanel :is(.pi-wa,.pi-wa span){color:#fff!important;-webkit
 /* खुलेको बेला "थप" को आफ्नै बटन हट्छ, नत्र अक्षरमाथिको tap त्यसैमा पर्थ्यो */
 html.prk-thap :is(#prkIT,#prkITStrip){display:none!important}
 @media (hover:none){#prkITStrip{pointer-events:none}}
-@media (max-width:449px){#prkITPanel .pibox{padding-left:22px;padding-right:10px}html #prkITPanel .pirow{font-size:.94rem}html #prkITPanel .pirow:first-child{font-size:1.05rem}html #prkITPanel .piacts{gap:6px}html #prkITPanel .piacts a{padding:0;font-size:.77rem}}
-@media (max-width:359px){html #prkITPanel .pirow{font-size:.9rem}html #prkITPanel .pirow:first-child{font-size:1rem}#prkITPanel .pibox{padding-left:20px;padding-right:10px}html #prkITPanel .piacts{flex-direction:column}html #prkITPanel .piacts a{flex:none}}
-@media (min-width:900px){#prkITPanel .pibox{padding-left:44px;padding-right:22px}}
-@media (prefers-reduced-motion:reduce){html #prkITPanel,#prkITPanel .pibox,#prkITPanel.open .pibox,#prkITPanel .pirow,#prkITPanel .piacts,#prkITPanel.open .pirow,#prkITPanel.open .piacts{transition:none!important}}
+@media (max-width:449px){#prkITPanel .pibox{margin-left:6px;padding-left:14px;padding-right:9px}html #prkITPanel .pirow{font-size:.94rem}html #prkITPanel .pirow:first-child{font-size:1.05rem}html #prkITPanel .piacts{gap:6px}html #prkITPanel .piacts a{padding:0;font-size:.77rem}}
+@media (max-width:359px){html #prkITPanel .pirow{font-size:.9rem}html #prkITPanel .pirow:first-child{font-size:1rem}#prkITPanel .pibox{padding-left:12px;padding-right:8px}html #prkITPanel .piacts{flex-direction:column}html #prkITPanel .piacts a{flex:none}}
+@media (min-width:900px){#prkITPanel .pibox{padding-left:24px;padding-right:22px}}
+@media (prefers-reduced-motion:reduce){html #prkITPanel,#prkITPanel .pibox,#prkITPanel.open .pibox,#prkITPanel .pirow,#prkITPanel .piacts,#prkITPanel.open .pirow,#prkITPanel.open .piacts{transition:none!important}#prkITPanel .pibox::after{display:none}}
