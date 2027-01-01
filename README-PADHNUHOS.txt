@@ -601,3 +601,8 @@ CNAME कहिल्यै नछुने!
 · पुरानो फर्काउन: index.html मा thap.css र thap.js का दुई लाइनको ठाउँमा
   assets/apInfoTab2.js राख्नुहोस् र sw.js को cache नम्बर बढाउनुहोस्
 · sw cache v31
+
+── १ जनवरी २०२७: EstimatePro का लिङ्कमा नाम ──
+· होमपेज, सफ्टवेयर/IT पेज र llms.txt: लिङ्कका शब्दमा ठेगानाको साटो
+  "इस्टिमेट प्रो (Estimate Pro Nepal)", ठेगाना उही
+· sw cache v32
