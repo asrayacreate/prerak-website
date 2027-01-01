@@ -13,7 +13,7 @@
     var pn=document.createElement("div");pn.id="prkITPanel";pn.setAttribute("role","dialog");pn.setAttribute("aria-label","थप विवरण · More info");
     pn.innerHTML='<div class="pibox"><div class="pib">'
       +row(L("Construction &amp; Interior","निर्माण र इन्टेरियर"))
-      +row(L("10 services, one team","१० सेवा, एउटै टिम"))
+      +row(L("Ten trades, one team","१० सेवा, एउटै टिम"))
       +row(L("Free site visit","निःशुल्क साइट भिजिट"))
       +row('<a class="pi-it" href="#it-solutions">'+L("Software &amp; IT too","सफ्टवेयर र IT पनि")+'</a>')
       +'</div><div class="piacts"><a class="pi-call" href="tel:+977'+p1+'">'+L("Call","फोन")+'</a><a class="pi-wa" href="https://wa.me/'+wa+'" target="_blank" rel="noopener">WhatsApp</a></div>'
