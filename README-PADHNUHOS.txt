@@ -594,3 +594,10 @@ CNAME कहिल्यै नछुने!
 · होमपेज, सफ्टवेयर/IT पेज, llms.txt र structured data मा लेखियो:
   EstimatePro प्रेरकले बनाएको हो, Asraya Create नामबाट प्रकाशित छ
 · sw cache v30
+
+── १ जनवरी २०२७: "थप विवरण" फ्रोस्टेड सिसाजस्तो ──
+· दायाँबाट निस्कन्छ, बढीमा आधा स्क्रिन, ५ सेकेन्डभित्र आफैँ जान्छ
+· कोड: assets/thap.css र assets/thap.js (फेर्दा index.html को ?v= पनि फेर्नुहोस्)
+· पुरानो फर्काउन: index.html मा thap.css र thap.js का दुई लाइनको ठाउँमा
+  assets/apInfoTab2.js राख्नुहोस् र sw.js को cache नम्बर बढाउनुहोस्
+· sw cache v31
