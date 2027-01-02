@@ -1,5 +1,10 @@
 # Prerak Multipurpose Pvt. Ltd. — https://prerakmultipurpose.com
 User-agent: *
 Allow: /
+Disallow: /README-PADHNUHOS.txt
+Disallow: /README.txt
+Disallow: /sahayak-index.txt
+Disallow: /play-store-listing.txt
+Disallow: /prerak-ai-worker.js
 
 Sitemap: https://prerakmultipurpose.com/sitemap.xml
