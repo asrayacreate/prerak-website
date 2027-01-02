@@ -303,7 +303,6 @@ try{window.__PRK_IMG_GUARD2__=true}catch(e){}
         ]
       }
     ],
-    "priceRange": "NPR 3,300/sq ft - NPR 3,900+/sq ft",
     "currenciesAccepted": "NPR",
     "address": {
       "@type": "PostalAddress",
@@ -669,10 +668,10 @@ try{window.__PRK_IMG_GUARD2__=true}catch(e){}
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "What are your pricing rates per square foot?",
+        "name": "How do I find out the cost for my house?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our rates start from NPR 3,300/sq ft for Standard build, NPR 3,600/sq ft for Premium, and NPR 3,900+/sq ft for Luxury. Final rate depends on site condition, material quality, design and quantity."
+          "text": "The cost depends on your site, design, size and materials. Book a free site visit or send us your house details, and we give you a written, itemised quote (BOQ)."
         }
       },
       {
@@ -792,6 +791,18 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
 <!-- Page CSS moved up from the body so the first paint is already fully styled. Empty style placeholders stay at the old spots in the body so element indices (nth-child) are unchanged. -->
 <link rel="stylesheet" href="assets/nk.css?v=fa08f7d8f8">
 <link rel="stylesheet" href="assets/site-4.css?v=8981d1eaf5">
+<style id="prkGharCtaCss">
+.prk-ghar-cta{display:flex;justify-content:center;margin:4px auto 26px;padding:0 16px}
+.prk-ghar-btn{display:flex;align-items:center;gap:14px;max-width:560px;width:100%;padding:14px 20px;border-radius:18px;text-decoration:none;background:linear-gradient(135deg,#1a3a6e,#0f2347);color:#fff;border:1px solid rgba(212,166,74,.7);box-shadow:0 10px 26px rgba(15,35,71,.28);transition:transform .2s,box-shadow .2s}
+.prk-ghar-btn:hover,.prk-ghar-btn:focus-visible{transform:translateY(-2px);box-shadow:0 14px 32px rgba(15,35,71,.36)}
+.prk-ghar-btn:focus-visible{outline:3px solid #d4a64a;outline-offset:3px}
+.prk-ghar-ic{flex:0 0 46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;background:rgba(212,166,74,.22)}
+.prk-ghar-tx{flex:1;display:flex;flex-direction:column;line-height:1.35}
+.prk-ghar-tx b{font-size:1rem;font-weight:800;color:#f5d48a}
+.prk-ghar-tx small{font-size:.8rem;opacity:.88;margin-top:2px}
+.prk-ghar-ar{font-size:1.3rem;color:#f5d48a}
+@media (prefers-reduced-motion:reduce){.prk-ghar-btn{transition:none}.prk-ghar-btn:hover{transform:none}}
+</style>
 </head>
 <body class="show-vc-on show-cal-on">
 <!-- Skip-to-content link for keyboard users (visible only when focused) -->
@@ -943,7 +954,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
       <a href="#it-solutions" onclick="closeMenu()"><span class="en">Digital &amp; IT</span><span class="ne np">IT समाधान</span></a>
       <a href="#projects" onclick="closeMenu()"><span class="en">Projects</span><span class="ne np">कामहरू</span></a>
       <a href="#why-us" onclick="closeMenu()"><span class="en">About</span><span class="ne np">हाम्रो बारे</span></a>
-      <a href="#pricing-section" onclick="closeMenu()"><span class="en">Pricing</span><span class="ne np">मूल्य</span></a>
+      <a href="#pricing-section" onclick="closeMenu()"><span class="en">Packages</span><span class="ne np">प्याकेज</span></a>
       <a href="#contact" onclick="closeMenu()"><span class="en">Contact</span><span class="ne np">सम्पर्क</span></a>
       <!-- World-class theme toggle (icon-only, cycles 3 themes) — top nav, after menu links -->
       <button type="button" class="nav-theme-btn" id="navThemeBtn" aria-label="Switch theme · थिम परिवर्तन" title="Change Theme · थिम बदल्नुहोस्"
@@ -1089,6 +1100,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
       <p class="sdesc en">From foundation to finishing, by one team. Tap any service for full details, photos and a free quote.</p>
       <p class="sdesc ne np">जगदेखि फिनिसिङसम्म, एउटै टिमबाट। कुनै पनि सेवामा थिच्नुहोस् — पूरा विवरण, फोटो र नि:शुल्क कोट पाउनुहोस्।</p>
     </div>
+    <div class="prk-ghar-cta reveal"><a href="https://estimateproerp.com/ghar" class="prk-ghar-btn"><span class="prk-ghar-ic" aria-hidden="true">🏠</span><span class="prk-ghar-tx"><b class="en">See house models and ask for the cost</b><b class="ne np">घरका मोडल हेर्नुहोस् र खर्च सोध्नुहोस्</b><small class="en">Pick a house you like and send us an inquiry</small><small class="ne np">मन परेको घर छान्नुहोस् र हामीलाई सोध्नुहोस्</small></span><span class="prk-ghar-ar" aria-hidden="true">→</span></a></div>
     <div class="svgrid" id="svcGrid"></div>
     <nav class="prk-svc-pages" aria-label="Service pages">
       <span class="prk-svc-pages-t"><span class="en">Read more about each service:</span><span class="ne np">हरेक सेवाको पूरा जानकारी:</span></span>
@@ -1181,8 +1193,8 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
         <p class="en">Health mobile app.</p>
         <p class="ne np">स्वास्थ्य सम्बन्धी mobile app</p></div></article>
     </div>
-    <p class="dit-note en" style="margin-top:20px">All of these apps are made by Prerak Multipurpose Pvt. Ltd., Hetauda. EstimatePro is published under our software name, Asraya Create. Its official website is estimateproerp.com. <a href="https://estimateproerp.com/">Estimate Pro Nepal: see what it costs to build a house</a></p>
-    <p class="dit-note ne np" style="margin-top:20px">यी सबै एप प्रेरक मल्टिपर्पोज प्रा. लि., हेटौंडाले बनाएका हुन्। EstimatePro हाम्रो सफ्टवेयरको नाम Asraya Create बाट प्रकाशित छ, र यसको आधिकारिक वेबसाइट estimateproerp.com हो। <a href="https://estimateproerp.com/">इस्टिमेट प्रो (Estimate Pro Nepal): घर बनाउने खर्च हेर्नुहोस्</a></p>
+    <p class="dit-note en" style="margin-top:20px">All of these apps are made by Prerak Multipurpose Pvt. Ltd., Hetauda. EstimatePro is published under our software name, Asraya Create. Its official website is estimateproerp.com. <a href="https://estimateproerp.com/ghar">Estimate Pro Nepal: see house models and ask for the cost</a></p>
+    <p class="dit-note ne np" style="margin-top:20px">यी सबै एप प्रेरक मल्टिपर्पोज प्रा. लि., हेटौंडाले बनाएका हुन्। EstimatePro हाम्रो सफ्टवेयरको नाम Asraya Create बाट प्रकाशित छ, र यसको आधिकारिक वेबसाइट estimateproerp.com हो। <a href="https://estimateproerp.com/ghar">इस्टिमेट प्रो (Estimate Pro Nepal): घरका मोडल हेर्नुहोस् र खर्च सोध्नुहोस्</a></p>
 
     <!-- (ख) the IT services we provide (company memorandum, section 5) -->
     <h3 class="dit-sub reveal"><span aria-hidden="true">🛠️</span> <span class="en">Scope of IT Services</span><span class="ne np">IT सेवा दायरा</span></h3>
@@ -1692,15 +1704,15 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
 <section class="sec" id="pricing-section" style="background:linear-gradient(180deg,var(--bg3) 0%,var(--bg2) 50%,var(--bg3) 100%);position:relative;overflow:hidden;padding:90px 0;">
   <div class="si" style="position:relative;z-index:2;">
     <div class="sh reveal" style="text-align:center;margin-bottom:60px;">
-      <div class="sey en" style="color:#22c55e;font-size:.7rem;letter-spacing:3px;font-weight:700;text-transform:uppercase;margin-bottom:14px;">💎 Transparent Pricing</div>
-      <div class="sey ne np" style="color:#22c55e;font-size:.7rem;letter-spacing:2px;font-weight:700;margin-bottom:14px;">पारदर्शी मूल्य</div>
+      <div class="sey en" style="color:#22c55e;font-size:.7rem;letter-spacing:3px;font-weight:700;text-transform:uppercase;margin-bottom:14px;">💎 Our Packages</div>
+      <div class="sey ne np" style="color:#22c55e;font-size:.7rem;letter-spacing:2px;font-weight:700;margin-bottom:14px;">हाम्रा प्याकेज</div>
       <h2 style="font-family:var(--fd);font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;color:#fff;margin:0 0 14px;line-height:1.2;">
         <span class="en">Build Your Dream — Choose Your Plan</span>
         <span class="ne np">आफ्नो सपनाको घर बनाउनुहोस्</span>
       </h2>
       <p style="color:rgba(255,255,255,.7);font-size:1rem;max-width:600px;margin:0 auto;">
-        <span class="en">Quality construction with honest pricing. Every project includes free design consultation, professional supervision, and warranty.</span>
-        <span class="ne np">गुणस्तरीय निर्माण, पारदर्शी मूल्य। सबै प्रोजेक्टमा निःशुल्क डिजाइन सल्लाह, सुपरीवेक्षण र वारेन्टी।</span>
+        <span class="en">Pick the package that suits you. The cost depends on your site and design, so we give you a written quote after a free site visit. Every project includes free design consultation, professional supervision and warranty.</span>
+        <span class="ne np">आफूलाई मिल्ने प्याकेज छान्नुहोस्। खर्च साइट र डिजाइनमा भर पर्छ, त्यसैले नि:शुल्क साइट भिजिटपछि लिखित कोटेसन दिन्छौँ। सबै प्रोजेक्टमा निःशुल्क डिजाइन सल्लाह, सुपरीवेक्षण र वारेन्टी।</span>
       </p>
     </div>
     <div id="pricing">
@@ -1709,50 +1721,38 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
         <div style="position:absolute;top:-28px;left:50%;transform:translateX(-50%);width:62px;height:62px;background:linear-gradient(135deg,#0e1a12,#1a0b0b);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;box-shadow:0 14px 32px rgba(0,0,0,.5),0 0 0 4px var(--bg);">🏠</div>
         <div style="font-family:var(--fd);font-size:1.45rem;font-weight:700;color:#fff;margin-top:18px;">Standard Build</div>
         <div style="font-size:.62rem;letter-spacing:2.5px;text-transform:uppercase;margin:6px 0 24px;font-weight:700;color:#22c55e;">FOR RESIDENTIAL</div>
-        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;">
-          <div style="font-size:.6rem;font-weight:700;letter-spacing:2px;color:#22c55e;margin-bottom:8px;">✨ STARTING FROM</div>
-          <div style="font-size:2.1rem;font-weight:800;color:#fff;line-height:1;"><span style="white-space:nowrap;">NPR 3,300</span><span style="font-size:.85rem;color:rgba(255,255,255,.6);font-weight:400;white-space:nowrap;">/sq ft</span></div>
-        </div>
+        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;"><button type="button" data-planid="standard" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:15px 14px;border-radius:14px;background:linear-gradient(135deg,#d4a64a,#b98a2e);border:0;color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.3)">💬 <span class="en">Ask the cost</span><span class="ne np">खर्च सोध्नुहोस्</span></button><div style="font-size:.68rem;color:rgba(255,255,255,.62);margin-top:8px"><span class="en">Written quote after a free site visit</span><span class="ne np">नि:शुल्क साइट भिजिटपछि लिखित कोटेसन</span></div></div>
         <ul style="list-style:none;padding:0;margin:0 0 28px;flex:1;">
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>RCC structure & quality materials</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>Standard finishing & painting</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>2-year warranty</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;"><span style="color:#22c55e;">✓</span>Free design consultation</li>
         </ul>
-        <button data-planid="standard" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:14px;border-radius:14px;background:rgba(34,197,94,.08);border:1.5px solid rgba(34,197,94,.35);color:#22c55e;font-weight:800;font-size:.78rem;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase;">Get Quote →</button>
       </div>
       <div class="price-card-pub" style="position:relative;padding:48px 30px 34px;border-radius:24px;background:linear-gradient(145deg,rgba(34,197,94,.1),rgba(22,16,32,.9));backdrop-filter:blur(22px);border:1px solid transparent;box-shadow:0 20px 50px rgba(0,0,0,.5),0 0 16px rgba(34,197,94,.12);display:flex;flex-direction:column;transform:scale(1.04);">
         <div style="position:absolute;top:18px;right:-38px;z-index:4;background:linear-gradient(135deg,#dc2626,#b91c1c);color:#fff;font-size:.55rem;font-weight:800;letter-spacing:2.5px;padding:5px 40px;transform:rotate(42deg);">POPULAR</div>
         <div style="position:absolute;top:-28px;left:50%;transform:translateX(-50%);width:62px;height:62px;background:linear-gradient(135deg,#dc2626,#b91c1c);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;box-shadow:0 14px 32px rgba(0,0,0,.5),0 0 0 4px var(--bg);">💎</div>
         <div style="font-family:var(--fd);font-size:1.45rem;font-weight:700;color:#fff;margin-top:18px;">Premium Build</div>
         <div style="font-size:.62rem;letter-spacing:2.5px;text-transform:uppercase;margin:6px 0 24px;font-weight:700;color:#22c55e;">BEST VALUE CHOICE</div>
-        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;">
-          <div style="font-size:.6rem;font-weight:700;letter-spacing:2px;color:#22c55e;margin-bottom:8px;">✨ STARTING FROM</div>
-          <div style="font-size:2.1rem;font-weight:800;color:#fff;line-height:1;"><span style="white-space:nowrap;">NPR 3,600</span><span style="font-size:.85rem;color:rgba(255,255,255,.6);font-weight:400;white-space:nowrap;">/sq ft</span></div>
-        </div>
+        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;"><button type="button" data-planid="premium" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:15px 14px;border-radius:14px;background:linear-gradient(135deg,#dc2626,#b91c1c);border:0;color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.3)">💬 <span class="en">Ask the cost</span><span class="ne np">खर्च सोध्नुहोस्</span></button><div style="font-size:.68rem;color:rgba(255,255,255,.62);margin-top:8px"><span class="en">Written quote after a free site visit</span><span class="ne np">नि:शुल्क साइट भिजिटपछि लिखित कोटेसन</span></div></div>
         <ul style="list-style:none;padding:0;margin:0 0 28px;flex:1;">
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>Premium materials & finishing</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>Modular kitchen & wardrobes</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>3-year warranty + free service</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;"><span style="color:#22c55e;">✓</span>Dedicated project manager</li>
         </ul>
-        <button data-planid="premium" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:14px;border-radius:14px;background:linear-gradient(135deg,#dc2626,#b91c1c);border:1.5px solid rgba(220,38,38,.5);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase;">Get Quote →</button>
       </div>
       <div class="price-card-pub" style="position:relative;padding:48px 30px 34px;border-radius:24px;background:linear-gradient(145deg,rgba(22,30,24,.75),rgba(15,14,24,.9));backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,.08);box-shadow:0 20px 60px rgba(0,0,0,.4);display:flex;flex-direction:column;">
         <div style="position:absolute;top:-28px;left:50%;transform:translateX(-50%);width:62px;height:62px;background:linear-gradient(135deg,#0e1a12,#1a0b0b);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;box-shadow:0 14px 32px rgba(0,0,0,.5),0 0 0 4px var(--bg);">👑</div>
         <div style="font-family:var(--fd);font-size:1.45rem;font-weight:700;color:#fff;margin-top:18px;">Luxury Build</div>
         <div style="font-size:.62rem;letter-spacing:2.5px;text-transform:uppercase;margin:6px 0 24px;font-weight:700;color:#22c55e;">CUSTOM DESIGN</div>
-        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;">
-          <div style="font-size:.6rem;font-weight:700;letter-spacing:2px;color:#22c55e;margin-bottom:8px;">✨ STARTING FROM</div>
-          <div style="font-size:2.1rem;font-weight:800;color:#fff;line-height:1;"><span style="white-space:nowrap;">NPR 3,900</span><span style="font-size:.85rem;color:rgba(255,255,255,.6);font-weight:400;white-space:nowrap;">/sq ft+</span></div>
-        </div>
+        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;"><button type="button" data-planid="luxury" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:15px 14px;border-radius:14px;background:linear-gradient(135deg,#d4a64a,#b98a2e);border:0;color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.3)">💬 <span class="en">Ask the cost</span><span class="ne np">खर्च सोध्नुहोस्</span></button><div style="font-size:.68rem;color:rgba(255,255,255,.62);margin-top:8px"><span class="en">Written quote after a free site visit</span><span class="ne np">नि:शुल्क साइट भिजिटपछि लिखित कोटेसन</span></div></div>
         <ul style="list-style:none;padding:0;margin:0 0 28px;flex:1;">
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>Architect-led custom design</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>Smart home automation</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>5-year comprehensive warranty</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;"><span style="color:#22c55e;">✓</span>Solar water heater &amp; geyser fitting</li>
         </ul>
-        <button data-planid="luxury" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:14px;border-radius:14px;background:rgba(34,197,94,.08);border:1.5px solid rgba(34,197,94,.35);color:#22c55e;font-weight:800;font-size:.78rem;letter-spacing:1.5px;cursor:pointer;text-transform:uppercase;">Get Quote →</button>
       </div>
     </div>
     <div style="text-align:center;margin-top:50px;max-width:780px;margin-left:auto;margin-right:auto;padding:24px 28px;background:rgba(34,197,94,.06);border:1px solid rgba(34,197,94,.18);border-radius:18px;">
@@ -1785,12 +1785,12 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
     <div id="faq" style="display:flex;flex-direction:column;gap:14px;">
       <div class="faq-item-pub" data-fid="0" style="background:linear-gradient(145deg,rgba(22,30,24,.65),rgba(15,14,24,.85));backdrop-filter:blur(20px);border:1px solid rgba(34,197,94,.2);border-radius:16px;overflow:hidden;">
         <button onclick="toggleFaqPub(0)" style="width:100%;padding:20px 24px;background:transparent;border:0;color:#fff;text-align:left;font-size:.95rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:inherit;">
-          <span><span class="en">💰 What are your pricing rates per square foot?</span><span class="ne np">💰 तपाईंको प्रति वर्ग फिट दर कति हो?</span></span>
+          <span><span class="en">💰 How do I find out the cost for my house?</span><span class="ne np">💰 मेरो घरको खर्च कसरी थाहा पाउने?</span></span>
           <span class="faq-arrow" style="color:#22c55e;font-size:1.2rem;transition:transform .3s;">▾</span>
         </button>
         <div class="faq-body-pub" style="display:none;padding:0 24px 20px;color:rgba(255,255,255,.78);line-height:1.7;font-size:.88rem;">
-          <span class="en">Our rates start from NPR 3,300/sq ft for Standard build, NPR 3,600/sq ft for Premium, and NPR 3,900+/sq ft for Luxury. Final rate depends on site condition, material quality, design and quantity.</span>
-          <span class="ne np">हाम्रो दर Standard को NPR 3,300/sq ft, Premium को NPR 3,600/sq ft, र Luxury को NPR 3,900+/sq ft बाट सुरु हुन्छ। अन्तिम दर साइट, सामग्री, डिजाइन र मात्रा अनुसार फरक पर्छ।</span>
+          <span class="en">The cost depends on your site, design, size and materials. Book a free site visit or send us your house details, and we give you a written, itemised quote (BOQ).</span>
+          <span class="ne np">खर्च तपाईंको साइट, डिजाइन, नाप र सामग्रीमा भर पर्छ। नि:शुल्क साइट भिजिट बुक गर्नुहोस् वा घरको विवरण पठाउनुहोस्, हामी लिखित र विस्तृत कोटेसन (BOQ) दिन्छौँ।</span>
         </div>
       </div>
       <div class="faq-item-pub" data-fid="90" style="background:linear-gradient(145deg,rgba(22,30,24,.65),rgba(15,14,24,.85));backdrop-filter:blur(20px);border:1px solid rgba(34,197,94,.2);border-radius:16px;overflow:hidden;">
@@ -2081,7 +2081,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
         <ul class="ft-pro-list">
           <li><a href="#home"><span class="en">About Us</span><span class="ne np">हाम्रोबारे</span></a></li>
           <li><a href="#projects"><span class="en">Projects</span><span class="ne np">परियोजना</span></a></li>
-          <li><a href="#pricing-section"><span class="en">Pricing</span><span class="ne np">मूल्य सूची</span></a></li>
+          <li><a href="#pricing-section"><span class="en">Packages</span><span class="ne np">प्याकेज</span></a></li>
           <li class="prk-empty-link"><a href="#testimonials"><span class="en">Reviews</span><span class="ne np">समीक्षा</span></a></li>
           <li id="ftFaqLi"><a href="#faq-section"><span class="en">FAQs</span><span class="ne np">प्रश्नोत्तर</span></a></li>
           <li><a href="#contact"><span class="en">Contact</span><span class="ne np">सम्पर्क</span></a></li>
@@ -4156,7 +4156,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
   </div>
 </div>
 
-<script src="assets/site-core.js?v=f72c9236a1"></script>
+<script src="assets/site-core.js?v=55081f2963"></script>
 
 <!-- MOBILE STICKY BOTTOM BAR (Call + WhatsApp + Quote) -->
 
@@ -4309,7 +4309,7 @@ var tries=0,t=setInterval(function(){tries++;if(wrap()||tries>40)clearInterval(t
 <script id="apRenderSrcValidate" src="assets/apRenderSrcValidate.js?v=c410658da8"></script>
 <script id="apHydrationHeal" src="assets/apHydrationHeal.js?v=0f234ff7d8"></script>
 <style></style>
-<script id="apAiAssist" src="assets/apAiAssist.js?v=f832c1cc60"></script>
+<script id="apAiAssist" src="assets/apAiAssist.js?v=6b0d710eb6"></script>
 <style></style>
 <script id="apHeroStatsFix">
 (function(){"use strict";

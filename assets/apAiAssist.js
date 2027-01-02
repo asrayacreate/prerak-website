@@ -128,9 +128,10 @@ function buildCtx(){try{
   var pj=PJv();
   if(pj.length)L.push("Completed projects:\n"+pj.slice(0,10).map(function(p){return "- "+(p.nm||"")+(p.loc?" ("+p.loc+(p.yr?", "+p.yr:"")+")":"")}).join("\n"));
   var pr=Array.isArray(d.pricing)?d.pricing:[];
-  if(pr.length)L.push("Pricing plans:\n"+pr.slice(0,6).map(function(x){return "- "+(x.nm||"")+": "+(x.amt||"")+(x.unit||"")}).join("\n"));
+  if(pr.length)L.push("Construction packages (names only): "+pr.slice(0,6).map(function(x){return x.nm||""}).join(", "));
+  L.push("Cost rule: Prerak does not publish construction or interior rates. Never give a per-sq-ft rate or any cost figure. Tell the customer the cost depends on site, design, size and materials, and ask them to call 9801069733, WhatsApp, or book a free site visit for a written quote.");
   try{if(typeof OFFICIAL_FB==="string"&&OFFICIAL_FB)L.push("Facebook page: Prerak Multipurpose Company Pvt. Ltd. — "+OFFICIAL_FB+" | Instagram: @asrayacreate")}catch(e){}
-  return L.join("\n").slice(0,6800);
+  return L.join("\n").replace(/(NPR|Rs\.?|रु\.?)?\s*[\d०-९][\d०-९,]*\s*\+?\s*(\/|per|प्रति)\s*(sq\.?\s*f(ee|oo)?t|square\s*f(ee|oo)t|वर्ग\s*(फिट|फुट))/gi,"(cost on request)").slice(0,6800);
 }catch(e){return "Company: PRERAK Multipurpose Pvt. Ltd., Hetauda, Nepal"}}
 function prkFmt(t){try{
   var s=esc(String(t));
