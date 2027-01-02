@@ -8,12 +8,12 @@ html[data-t="saffron"] .nk{--sky1:#f7a64a;--sky2:#ffe7b5;--h1:#e9b676;--h2:#8fae
 .nk-land .h1{fill:var(--h1)}.nk-land .h2{fill:var(--h2)}.nk-land .h3{fill:var(--h3)}
 .nk-in{max-width:1320px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);column-gap:36px;align-items:end}
 .nk-tx{align-self:center;padding-bottom:104px}
-html body:not(.admin-mode) #home :is(h1,h1 *,.nk-kick,.nk-kick *,.nk-sub,.nk-sub *){color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;text-shadow:none!important;background:none!important;-webkit-text-stroke:0!important;opacity:1!important}
+html body:not(.admin-mode) #home :is(.nk-h1,.nk-h1 *,.nk-kick,.nk-kick *,.nk-sub,.nk-sub *){color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;text-shadow:none!important;background:none!important;-webkit-text-stroke:0!important;opacity:1!important}
 html body #home .nk-kick{display:block!important;margin:0 0 8px!important;padding:0!important;border:0!important;box-shadow:none!important;font:700 1.05rem/1.4 var(--fb)!important;letter-spacing:0!important;text-transform:none!important;backdrop-filter:none!important}
-html body #home h1{font-family:var(--fd)!important;font-weight:800!important;font-size:clamp(2.3rem,4.5vw,3.9rem)!important;line-height:1.08!important;letter-spacing:-.01em!important;margin:0!important;max-width:none!important}
-html body #home h1 :is(em,.st){font-style:normal!important;font-family:inherit!important}
+html body #home .nk-h1{font-family:var(--fd)!important;font-weight:800!important;font-size:clamp(2.3rem,4.5vw,3.9rem)!important;line-height:1.08!important;letter-spacing:-.01em!important;margin:0!important;max-width:none!important}
+html body #home .nk-h1 :is(em,.st){font-style:normal!important;font-family:inherit!important}
 html body #home .nk-sub{font:500 1.02rem/1.65 var(--fb)!important;max-width:56ch!important;margin:16px 0 22px!important}
-html body #home .np{font-family:'Noto Sans Devanagari',var(--fb)}html body #home h1 .np{font-family:var(--fd)}
+html body #home .np{font-family:'Noto Sans Devanagari',var(--fb)}html body #home .nk-h1 .np{font-family:var(--fd)}
 .nk-act{display:flex;flex-wrap:wrap;gap:10px}
 html body #home .nk-b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 17px;border-radius:8px;border:2px solid #0f2347;font:700 1rem/1.25 var(--fb);text-decoration:none;text-align:center;cursor:pointer;transition:transform .15s}
 html body #home .nk-b:hover{transform:translateY(-2px)}html body #home .nk-b:focus-visible,.nk-chips button:focus-visible,.nk-pin:focus-visible{outline:3px solid #f2b632;outline-offset:3px}
@@ -79,8 +79,8 @@ html body #pricing .nk-ph{width:96px!important;height:84px!important;top:-46px!i
 html body .nk#home{padding-top:62px!important}
 .nk-in{grid-template-columns:minmax(0,1fr);padding:0 16px}
 .nk-tx{display:contents}
-.nk-kick{order:1}#home h1{order:2}.nk-stage{order:3;justify-self:center;margin-top:-6px}.nk-tr{order:4;padding:12px 0}.nk-act{order:5}.nk-sub{order:6}
-html body #home h1{font-size:clamp(2.1rem,9.4vw,3.4rem)!important}
+.nk-kick{order:1}#home .nk-h1{order:2}.nk-stage{order:3;justify-self:center;margin-top:-6px}.nk-tr{order:4;padding:12px 0}.nk-act{order:5}.nk-sub{order:6}
+html body #home .nk-h1{font-size:clamp(2.1rem,9.4vw,3.4rem)!important}
 .nk-land{bottom:auto;top:210px;height:440px}
 .nk-act{display:grid;grid-template-columns:1fr 1fr;padding-top:16px}
 html body #home .nk-sub{margin:0!important;padding:16px 0 26px!important}
@@ -96,3 +96,5 @@ html body #prkAiHint{display:none!important}
 html body #quote-modal #qm-plan-desc{color:#d5dae6!important;-webkit-text-fill-color:#d5dae6!important}
 html body #quote-modal #qm-plan-desc b{color:#f0b848!important;-webkit-text-fill-color:#f0b848!important}
 html body #quote-modal .qm-gps-btn,html body #quote-modal .qm-gps-btn *{color:#fff!important;-webkit-text-fill-color:#fff!important}
+
+html body #home h1.nk-kick{font-family:var(--fb)!important;font-size:1.05rem!important;line-height:1.4!important;font-weight:700!important;margin:0 0 8px!important;max-width:none!important;letter-spacing:0!important;text-transform:none!important}
