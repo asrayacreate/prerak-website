@@ -802,6 +802,10 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
 .prk-ghar-tx small{font-size:.8rem;opacity:.88;margin-top:2px}
 .prk-ghar-ar{font-size:1.3rem;color:#f5d48a}
 @media (prefers-reduced-motion:reduce){.prk-ghar-btn{transition:none}.prk-ghar-btn:hover{transform:none}}
+html .prk-ghar-btn,html[data-t] .prk-ghar-btn{background:linear-gradient(135deg,#1a3a6e,#0f2347)!important;color:#fff!important;opacity:1!important}
+html .prk-ghar-btn .prk-ghar-tx b,html[data-t] .prk-ghar-btn .prk-ghar-tx b{color:#f5d48a!important;-webkit-text-fill-color:#f5d48a!important}
+html .prk-ghar-btn .prk-ghar-tx small,html[data-t] .prk-ghar-btn .prk-ghar-tx small,html .prk-ghar-btn .prk-ghar-ar,html[data-t] .prk-ghar-btn .prk-ghar-ar{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html .prk-ask-btn,html[data-t] .prk-ask-btn,html .prk-ask-btn span,html[data-t] .prk-ask-btn span{color:#fff!important;-webkit-text-fill-color:#fff!important}
 </style>
 </head>
 <body class="show-vc-on show-cal-on">
@@ -1100,7 +1104,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
       <p class="sdesc en">From foundation to finishing, by one team. Tap any service for full details, photos and a free quote.</p>
       <p class="sdesc ne np">जगदेखि फिनिसिङसम्म, एउटै टिमबाट। कुनै पनि सेवामा थिच्नुहोस् — पूरा विवरण, फोटो र नि:शुल्क कोट पाउनुहोस्।</p>
     </div>
-    <div class="prk-ghar-cta reveal"><a href="https://estimateproerp.com/ghar" class="prk-ghar-btn"><span class="prk-ghar-ic" aria-hidden="true">🏠</span><span class="prk-ghar-tx"><b class="en">See house models and ask for the cost</b><b class="ne np">घरका मोडल हेर्नुहोस् र खर्च सोध्नुहोस्</b><small class="en">Pick a house you like and send us an inquiry</small><small class="ne np">मन परेको घर छान्नुहोस् र हामीलाई सोध्नुहोस्</small></span><span class="prk-ghar-ar" aria-hidden="true">→</span></a></div>
+    <div class="prk-ghar-cta"><a href="https://estimateproerp.com/ghar" class="prk-ghar-btn"><span class="prk-ghar-ic" aria-hidden="true">🏠</span><span class="prk-ghar-tx"><b class="en">See house models and ask for the cost</b><b class="ne np">घरका मोडल हेर्नुहोस् र खर्च सोध्नुहोस्</b><small class="en">Pick a house you like and send us an inquiry</small><small class="ne np">मन परेको घर छान्नुहोस् र हामीलाई सोध्नुहोस्</small></span><span class="prk-ghar-ar" aria-hidden="true">→</span></a></div>
     <div class="svgrid" id="svcGrid"></div>
     <nav class="prk-svc-pages" aria-label="Service pages">
       <span class="prk-svc-pages-t"><span class="en">Read more about each service:</span><span class="ne np">हरेक सेवाको पूरा जानकारी:</span></span>
@@ -1721,7 +1725,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
         <div style="position:absolute;top:-28px;left:50%;transform:translateX(-50%);width:62px;height:62px;background:linear-gradient(135deg,#0e1a12,#1a0b0b);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;box-shadow:0 14px 32px rgba(0,0,0,.5),0 0 0 4px var(--bg);">🏠</div>
         <div style="font-family:var(--fd);font-size:1.45rem;font-weight:700;color:#fff;margin-top:18px;">Standard Build</div>
         <div style="font-size:.62rem;letter-spacing:2.5px;text-transform:uppercase;margin:6px 0 24px;font-weight:700;color:#22c55e;">FOR RESIDENTIAL</div>
-        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;"><button type="button" data-planid="standard" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:15px 14px;border-radius:14px;background:linear-gradient(135deg,#d4a64a,#b98a2e);border:0;color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.3)">💬 <span class="en">Ask the cost</span><span class="ne np">खर्च सोध्नुहोस्</span></button><div style="font-size:.68rem;color:rgba(255,255,255,.62);margin-top:8px"><span class="en">Written quote after a free site visit</span><span class="ne np">नि:शुल्क साइट भिजिटपछि लिखित कोटेसन</span></div></div>
+        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;"><button type="button" class="prk-ask-btn" data-planid="standard" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:15px 14px;border-radius:14px;background:linear-gradient(135deg,#d4a64a,#b98a2e);border:0;color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.3)">💬 <span class="en">Ask the cost</span><span class="ne np">खर्च सोध्नुहोस्</span></button><div style="font-size:.68rem;color:rgba(255,255,255,.62);margin-top:8px"><span class="en">Written quote after a free site visit</span><span class="ne np">नि:शुल्क साइट भिजिटपछि लिखित कोटेसन</span></div></div>
         <ul style="list-style:none;padding:0;margin:0 0 28px;flex:1;">
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>RCC structure & quality materials</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>Standard finishing & painting</li>
@@ -1734,7 +1738,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
         <div style="position:absolute;top:-28px;left:50%;transform:translateX(-50%);width:62px;height:62px;background:linear-gradient(135deg,#dc2626,#b91c1c);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;box-shadow:0 14px 32px rgba(0,0,0,.5),0 0 0 4px var(--bg);">💎</div>
         <div style="font-family:var(--fd);font-size:1.45rem;font-weight:700;color:#fff;margin-top:18px;">Premium Build</div>
         <div style="font-size:.62rem;letter-spacing:2.5px;text-transform:uppercase;margin:6px 0 24px;font-weight:700;color:#22c55e;">BEST VALUE CHOICE</div>
-        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;"><button type="button" data-planid="premium" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:15px 14px;border-radius:14px;background:linear-gradient(135deg,#dc2626,#b91c1c);border:0;color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.3)">💬 <span class="en">Ask the cost</span><span class="ne np">खर्च सोध्नुहोस्</span></button><div style="font-size:.68rem;color:rgba(255,255,255,.62);margin-top:8px"><span class="en">Written quote after a free site visit</span><span class="ne np">नि:शुल्क साइट भिजिटपछि लिखित कोटेसन</span></div></div>
+        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;"><button type="button" class="prk-ask-btn" data-planid="premium" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:15px 14px;border-radius:14px;background:linear-gradient(135deg,#dc2626,#b91c1c);border:0;color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.3)">💬 <span class="en">Ask the cost</span><span class="ne np">खर्च सोध्नुहोस्</span></button><div style="font-size:.68rem;color:rgba(255,255,255,.62);margin-top:8px"><span class="en">Written quote after a free site visit</span><span class="ne np">नि:शुल्क साइट भिजिटपछि लिखित कोटेसन</span></div></div>
         <ul style="list-style:none;padding:0;margin:0 0 28px;flex:1;">
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>Premium materials & finishing</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>Modular kitchen & wardrobes</li>
@@ -1746,7 +1750,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
         <div style="position:absolute;top:-28px;left:50%;transform:translateX(-50%);width:62px;height:62px;background:linear-gradient(135deg,#0e1a12,#1a0b0b);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.55rem;box-shadow:0 14px 32px rgba(0,0,0,.5),0 0 0 4px var(--bg);">👑</div>
         <div style="font-family:var(--fd);font-size:1.45rem;font-weight:700;color:#fff;margin-top:18px;">Luxury Build</div>
         <div style="font-size:.62rem;letter-spacing:2.5px;text-transform:uppercase;margin:6px 0 24px;font-weight:700;color:#22c55e;">CUSTOM DESIGN</div>
-        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;"><button type="button" data-planid="luxury" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:15px 14px;border-radius:14px;background:linear-gradient(135deg,#d4a64a,#b98a2e);border:0;color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.3)">💬 <span class="en">Ask the cost</span><span class="ne np">खर्च सोध्नुहोस्</span></button><div style="font-size:.68rem;color:rgba(255,255,255,.62);margin-top:8px"><span class="en">Written quote after a free site visit</span><span class="ne np">नि:शुल्क साइट भिजिटपछि लिखित कोटेसन</span></div></div>
+        <div style="text-align:center;padding:18px 0;border-top:1px solid rgba(34,197,94,.15);margin-bottom:20px;"><button type="button" class="prk-ask-btn" data-planid="luxury" onclick="openQuoteModal(this.dataset.planid)" style="width:100%;padding:15px 14px;border-radius:14px;background:linear-gradient(135deg,#d4a64a,#b98a2e);border:0;color:#fff;font-weight:800;font-size:.95rem;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.3)">💬 <span class="en">Ask the cost</span><span class="ne np">खर्च सोध्नुहोस्</span></button><div style="font-size:.68rem;color:rgba(255,255,255,.62);margin-top:8px"><span class="en">Written quote after a free site visit</span><span class="ne np">नि:शुल्क साइट भिजिटपछि लिखित कोटेसन</span></div></div>
         <ul style="list-style:none;padding:0;margin:0 0 28px;flex:1;">
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>Architect-led custom design</li>
           <li style="display:flex;gap:12px;font-size:.82rem;color:rgba(255,255,255,.85);padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);"><span style="color:#22c55e;">✓</span>Smart home automation</li>
@@ -4156,7 +4160,7 @@ if(/^G-X+$/.test(GA_ID))return;var g=document.createElement("script");g.async=tr
   </div>
 </div>
 
-<script src="assets/site-core.js?v=55081f2963"></script>
+<script src="assets/site-core.js?v=ac2f5cd66c"></script>
 
 <!-- MOBILE STICKY BOTTOM BAR (Call + WhatsApp + Quote) -->
 
